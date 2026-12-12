@@ -1,0 +1,2871 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhafin Wahyu Wicaksono — Computer Science &amp; Software Engineering Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-cyan': '#02D2E3',
+        'accent-brass': '#02D2E3',
+        'accent-sage': '#02D2E3',
+        'light-primary': '#0E0F14',
+        'light-on-primary': '#02D2E3',
+        'light-primary-container': '#1B1D24',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4D555E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EBEEF1',
+        'light-on-secondary-container': '#090A0B',
+        'light-tertiary': '#02D2E3',
+        'light-on-tertiary': '#090A0B',
+        'light-tertiary-container': '#D8F7FA',
+        'light-on-tertiary-container': '#090A0B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-surface': '#F7FAFB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EBEEF1',
+        'light-surface-container': '#DFE5E9',
+        'light-surface-container-high': '#CED6DC',
+        'light-on-surface': '#090A0B',
+        'light-on-surface-variant': '#4D555E',
+        'light-outline': '#7A828C',
+        'light-outline-variant': '#DFE5E9',
+        'dark-primary': '#02D2E3',
+        'dark-on-primary': '#090A0B',
+        'dark-primary-container': '#00B4C4',
+        'dark-on-primary-container': '#090A0B',
+        'dark-secondary': '#B6C1C8',
+        'dark-on-secondary': '#090A0B',
+        'dark-secondary-container': '#1B1D24',
+        'dark-on-secondary-container': '#FFFFFF',
+        'dark-tertiary': '#02D2E3',
+        'dark-on-tertiary': '#090A0B',
+        'dark-tertiary-container': '#1B1D24',
+        'dark-on-tertiary-container': '#02D2E3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-surface': '#0E0F14',
+        'dark-surface-container-lowest': '#090A0B',
+        'dark-surface-container-low': '#1B1D24',
+        'dark-surface-container': '#242730',
+        'dark-surface-container-high': '#2A2D36',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#B6C1C8',
+        'dark-outline': '#535450',
+        'dark-outline-variant': '#2A2D36',
+      },
+      borderRadius: {
+        'sm': '0px',
+        'DEFAULT': '2px',
+        'md': '2px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Oswald"', 'sans-serif'],
+        'headline': ['"Oswald"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Space Grotesk"', 'sans-serif'],
+        'label': ['"Red Hat Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['44px', { lineHeight: '44px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg': ['48px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['34px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['30px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '250ms',
+        'word-reveal': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'word-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.33, 0, 0, 1)',
+        'word-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    /* Hallmark v2.0.0 — The Floor: tokenized palette/type, overflow-x: clip, instant focus-visible */
+    :root {
+      --font-display: "Oswald", sans-serif;
+      --font-sans: "Space Grotesk", sans-serif;
+      --font-mono: "Red Hat Mono", monospace;
+      --backdrop-scrim: rgba(9, 10, 11, 0.78);
+      --focus-ring: #02D2E3;
+      --contour-light: rgba(9, 10, 11, 0.06);
+      --contour-dark: rgba(255, 255, 255, 0.06);
+      --grid-dark: rgba(255, 255, 255, 0.04);
+      --surface-light: #F7FAFB;
+      --surface-dark: #0E0F14;
+      --accent-cyan: #02D2E3;
+    }
+    html, body {
+      overflow-x: clip;
+    }
+    h1, h2, h3 {
+      overflow-wrap: break-word;
+      min-width: 0;
+    }
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 2px;
+      transition: none;
+    }
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .font-mono-label {
+      font-family: var(--font-mono);
+    }
+    .chamfer-btn {
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+    }
+    .chamfer-plate {
+      clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
+    }
+    .chequered-seam {
+      background-image:
+        linear-gradient(45deg, var(--surface-light) 25%, transparent 25%),
+        linear-gradient(-45deg, var(--surface-light) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, var(--surface-light) 75%),
+        linear-gradient(-45deg, transparent 75%, var(--surface-light) 75%);
+      background-size: 24px 24px;
+      background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+    }
+    .contour-bg-light {
+      background-image:
+        radial-gradient(circle at 22% 35%, transparent 18%, var(--contour-light) 18.4%, transparent 18.8%),
+        radial-gradient(circle at 22% 35%, transparent 32%, var(--contour-light) 32.4%, transparent 32.8%),
+        radial-gradient(circle at 78% 60%, transparent 24%, var(--contour-light) 24.4%, transparent 24.8%),
+        radial-gradient(circle at 78% 60%, transparent 40%, var(--contour-light) 40.4%, transparent 40.8%);
+    }
+    .telemetry-grid-dark {
+      background-image:
+        linear-gradient(to right, var(--grid-dark) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-dark) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    .contour-bg-dark {
+      background-image:
+        radial-gradient(circle at 80% 30%, transparent 20%, var(--contour-dark) 20.4%, transparent 20.8%),
+        radial-gradient(circle at 80% 30%, transparent 35%, var(--contour-dark) 35.4%, transparent 35.8%),
+        radial-gradient(circle at 18% 75%, transparent 25%, var(--contour-dark) 25.4%, transparent 25.8%);
+    }
+    dialog::backdrop {
+      background: var(--backdrop-scrim);
+    }
+
+    /* Smooth theme & slide transitions */
+    body, section, header, footer, .chamfer-plate, .project-card, input, select, textarea {
+      transition: background-color 0.45s cubic-bezier(.22, 1, .36, 1), color 0.35s ease, border-color 0.35s ease;
+    }
+
+    /* Theme Modes: Dark, Cyber, Amber */
+    html[data-theme="dark"],
+    html[data-theme="cyber"],
+    html[data-theme="amber"] {
+      --surface-light: #090A0B;
+      --contour-light: rgba(255, 255, 255, 0.05);
+    }
+
+    html[data-theme="cyber"] {
+      --accent-cyan: #00F0FF;
+      --focus-ring: #00F0FF;
+      --surface-dark: #07080D;
+      --grid-dark: rgba(0, 240, 255, 0.06);
+    }
+
+    html[data-theme="amber"] {
+      --accent-cyan: #FFB000;
+      --focus-ring: #FFB000;
+      --surface-dark: #0B0B0C;
+      --grid-dark: rgba(255, 176, 0, 0.05);
+    }
+
+    html[data-theme="dark"] body,
+    html[data-theme="cyber"] body,
+    html[data-theme="amber"] body,
+    html[data-theme="dark"] .bg-light-surface,
+    html[data-theme="cyber"] .bg-light-surface,
+    html[data-theme="amber"] .bg-light-surface {
+      background-color: #090A0B !important;
+      color: #F7FAFB !important;
+    }
+
+    html[data-theme="dark"] .bg-light-surface-container-lowest,
+    html[data-theme="cyber"] .bg-light-surface-container-lowest,
+    html[data-theme="amber"] .bg-light-surface-container-lowest,
+    html[data-theme="dark"] .bg-light-surface-container-lowest\/70,
+    html[data-theme="cyber"] .bg-light-surface-container-lowest\/70,
+    html[data-theme="amber"] .bg-light-surface-container-lowest\/70,
+    html[data-theme="dark"] .bg-light-surface-container-low,
+    html[data-theme="cyber"] .bg-light-surface-container-low,
+    html[data-theme="amber"] .bg-light-surface-container-low {
+      background-color: #12141A !important;
+      color: #F7FAFB !important;
+    }
+
+    html[data-theme="dark"] .text-light-on-surface,
+    html[data-theme="cyber"] .text-light-on-surface,
+    html[data-theme="amber"] .text-light-on-surface {
+      color: #F7FAFB !important;
+    }
+
+    html[data-theme="dark"] .text-light-on-surface-variant,
+    html[data-theme="cyber"] .text-light-on-surface-variant,
+    html[data-theme="amber"] .text-light-on-surface-variant {
+      color: #A6B0BA !important;
+    }
+
+    html[data-theme="dark"] .border-light-outline-variant,
+    html[data-theme="cyber"] .border-light-outline-variant,
+    html[data-theme="amber"] .border-light-outline-variant {
+      border-color: #262A34 !important;
+    }
+
+    html[data-theme="dark"] .bg-light-primary,
+    html[data-theme="cyber"] .bg-light-primary,
+    html[data-theme="amber"] .bg-light-primary {
+      background-color: #161922 !important;
+    }
+
+    html[data-theme="cyber"] .text-accent-cyan,
+    html[data-theme="cyber"] .text-dark-primary {
+      color: #00F0FF !important;
+    }
+    html[data-theme="cyber"] .bg-accent-cyan,
+    html[data-theme="cyber"] .bg-dark-primary {
+      background-color: #00F0FF !important;
+      color: #07080D !important;
+    }
+    html[data-theme="cyber"] .border-dark-primary,
+    html[data-theme="cyber"] .border-accent-cyan\/40 {
+      border-color: #00F0FF !important;
+    }
+
+    html[data-theme="amber"] .text-accent-cyan,
+    html[data-theme="amber"] .text-dark-primary {
+      color: #FFB000 !important;
+    }
+    html[data-theme="amber"] .bg-accent-cyan,
+    html[data-theme="amber"] .bg-dark-primary {
+      background-color: #FFB000 !important;
+      color: #0B0B0C !important;
+    }
+    html[data-theme="amber"] .border-dark-primary,
+    html[data-theme="amber"] .border-accent-cyan\/40 {
+      border-color: #FFB000 !important;
+    }
+
+    /* Slide Rail Indicator */
+    .slide-dot.is-active .slide-dot__bar {
+      width: 1.5rem;
+      background-color: var(--accent-cyan);
+    }
+    .slide-dot .slide-dot__label {
+      background-color: #0E0F14;
+      color: #F7FAFB;
+      padding: 0.125rem 0.375rem;
+    }
+    .slide-dot.is-active .slide-dot__label {
+      opacity: 1;
+      color: var(--accent-cyan);
+    }
+
+    /* Lumora-inspired Page Loader */
+    .portfolio-loader {
+      position: fixed; inset: 0; z-index: 120;
+      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+      padding: 2.5rem 1.5rem;
+      background: #090A0B; color: #F7FAFB;
+      transition: transform 0.75s cubic-bezier(.22, 1, .36, 1);
+    }
+    .portfolio-loader.is-exiting { transform: translateY(-100%); pointer-events: none; }
+    .portfolio-loader__track { width: min(22rem, 72vw); height: 1px; background: rgba(255, 255, 255, 0.16); overflow: hidden; }
+    .portfolio-loader__fill { height: 100%; width: 0%; background: var(--accent-cyan); transition: width 0.08s ease-out; }
+
+    /* Editorial Artist Portfolio & Lumora-inspired fluid row hover */
+    .project-card {
+      transition: background-color 0.4s cubic-bezier(.22, 1, .36, 1), padding-left 0.4s cubic-bezier(.22, 1, .36, 1), padding-right 0.4s cubic-bezier(.22, 1, .36, 1);
+    }
+    @media (hover: hover) {
+      .project-card:hover {
+        padding-left: 1.75rem;
+        padding-right: 1rem;
+      }
+    }
+    .editorial-frame {
+      box-shadow: 0 24px 48px -24px rgba(9, 10, 11, 0.28);
+      transition: transform 0.5s cubic-bezier(.22, 1, .36, 1), box-shadow 0.5s cubic-bezier(.22, 1, .36, 1);
+    }
+    @media (hover: hover) {
+      .editorial-frame:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 32px 64px -24px rgba(9, 10, 11, 0.36);
+      }
+    }
+    #featured-slider-track > article > div {
+      transition: opacity 0.55s cubic-bezier(.22, 1, .36, 1), transform 0.65s cubic-bezier(.22, 1, .36, 1);
+    }
+    #featured-slider-track > article:not(.is-slide-active) > div {
+      opacity: 0.35;
+      transform: translateY(10px) scale(0.985);
+    }
+    #featured-slider-track > article.is-slide-active > div {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+    #linimasa .chamfer-plate {
+      transition: transform 0.35s cubic-bezier(.22, 1, .36, 1), border-color 0.35s ease, background-color 0.45s cubic-bezier(.22, 1, .36, 1);
+    }
+    @media (hover: hover) {
+      #linimasa .chamfer-plate:hover {
+        transform: translateY(-3px);
+      }
+    }
+    dialog[open] {
+      animation: modalSpringIn 0.38s cubic-bezier(.22, 1, .36, 1) forwards;
+    }
+    @keyframes modalSpringIn {
+      from { opacity: 0; transform: translateY(18px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Interactive Tap / Click Ripple & Soft Ring Pulse */
+    .tap-fx-host {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9999;
+      overflow: hidden;
+    }
+    .tap-ripple {
+      position: fixed;
+      width: 36px;
+      height: 36px;
+      margin-left: -18px;
+      margin-top: -18px;
+      border-radius: 9999px;
+      background: radial-gradient(circle, var(--accent-cyan) 0%, transparent 72%);
+      opacity: 0.28;
+      transform: scale(0.2);
+      animation: tapRippleOut 520ms cubic-bezier(.22, 1, .36, 1) forwards;
+      will-change: transform, opacity;
+    }
+    .tap-ring {
+      position: fixed;
+      width: 36px;
+      height: 36px;
+      margin-left: -18px;
+      margin-top: -18px;
+      border-radius: 9999px;
+      border: 1.5px solid var(--accent-cyan);
+      opacity: 0.65;
+      transform: scale(0.35);
+      animation: tapRingOut 640ms cubic-bezier(.16, 1, .3, 1) forwards;
+      will-change: transform, opacity;
+    }
+    @keyframes tapRippleOut {
+      to { opacity: 0; transform: scale(2.1); }
+    }
+    @keyframes tapRingOut {
+      to { opacity: 0; transform: scale(2.6); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .tap-ripple, .tap-ring { display: none !important; }
+      #main-deck-track, .main-slide { transition: none !important; }
+      .main-slide:not(.is-active) { transform: none; }
+    }
+    #main-deck-track {
+      transition: transform 0.78s cubic-bezier(.16, 1, .3, 1);
+      will-change: transform;
+    }
+    .main-slide {
+      transition: opacity 0.55s cubic-bezier(.16, 1, .3, 1), transform 0.7s cubic-bezier(.16, 1, .3, 1);
+    }
+    .main-slide:not(.is-active) {
+      opacity: 0.2;
+      transform: scale(0.975);
+      pointer-events: none;
+    }
+    .main-slide.is-active {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .slide-sweep-veil {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      pointer-events: none;
+      background: linear-gradient(90deg, transparent 0%, var(--accent-cyan) 48%, rgba(14, 15, 20, 0.75) 52%, transparent 100%);
+      opacity: 0;
+      transform: translateX(-100%) skewX(-12deg);
+      will-change: transform, opacity;
+    }
+    .slide-sweep-veil.is-sweeping {
+      animation: slideSweepAcross 0.65s cubic-bezier(.22, 1, .36, 1) forwards;
+    }
+    @keyframes slideSweepAcross {
+      0% { opacity: 0; transform: translateX(-100%) skewX(-12deg); }
+      35% { opacity: 0.36; }
+      100% { opacity: 0; transform: translateX(100%) skewX(-12deg); }
+    }
+    .slide-hud-toast {
+      position: fixed;
+      top: 5rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(-10px) scale(0.94);
+      z-index: 85;
+      pointer-events: none;
+      padding: 0.4rem 0.9rem;
+      background: #0E0F14;
+      color: var(--accent-cyan);
+      border: 1px solid var(--accent-cyan);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      opacity: 0;
+      box-shadow: 0 14px 30px -10px rgba(2, 210, 227, 0.35);
+    }
+    .slide-hud-toast.is-showing {
+      animation: hudToastPop 0.95s cubic-bezier(.22, 1, .36, 1) forwards;
+    }
+    @keyframes hudToastPop {
+      0% { opacity: 0; transform: translateX(-50%) translateY(-10px) scale(0.92); }
+      20% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
+      75% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
+      100% { opacity: 0; transform: translateX(-50%) translateY(-6px) scale(0.96); }
+    }
+    .main-nav-link {
+      position: relative;
+      padding-bottom: 0.2rem;
+    }
+    .main-nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      background: var(--accent-cyan);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.32s cubic-bezier(.22, 1, .36, 1);
+    }
+    .main-nav-link.is-nav-active::after {
+      transform: scaleX(1);
+    }
+    .main-slide.is-entering {
+      animation: slideStageIn 0.58s cubic-bezier(.16, 1, .3, 1);
+    }
+    @keyframes slideStageIn {
+      from { filter: blur(4px); }
+      to { filter: blur(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .slide-sweep-veil, .slide-hud-toast { display: none !important; }
+      .main-slide.is-entering { animation: none !important; }
+    }
+    /* Sticky Stack & Recede Effect */
+.stack-wrapper {
+  position: relative;
+  background: #090a0b;
+}
+.stack-layer {
+  position: sticky;
+  top: 0;
+  will-change: transform;
+}
+.stack-inner {
+  transform-origin: center top;
+  background: inherit;
+}
+.stack-shade {
+  position: absolute;
+  inset: 0;
+  background: #090a0b;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 40;
+}
+
+/* Bracket Corners */
+.bracket-panel {
+  position: relative;
+  padding: 1rem 1.25rem;
+}
+.bracket-panel::before,
+.bracket-panel::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-color: currentColor;
+  pointer-events: none;
+}
+.bracket-panel::before {
+  top: 0; left: 0;
+  border-top: 1px solid; border-left: 1px solid;
+}
+.bracket-panel::after {
+  bottom: 0; right: 0;
+  border-bottom: 1px solid; border-right: 1px solid;
+}
+
+/* Chamfered Button + Cyan Flood */
+.btn-chamfer {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 0.85rem 1.75rem;
+  background: #0e0f14;
+  color: #02d2e3;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%);
+  overflow: hidden;
+  transition: color 250ms cubic-bezier(0.33, 0, 0, 1);
+}
+.btn-chamfer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #02d2e3;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 250ms cubic-bezier(0.33, 0, 0, 1);
+  z-index: 0;
+}
+.btn-chamfer:hover {
+  color: #090a0b;
+}
+.btn-chamfer:hover::before {
+  transform: scaleX(1);
+}
+.btn-chamfer > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Chequered Seam */
+.chequered-seam {
+  display: grid;
+  grid-template-columns: repeat(24, 1fr);
+  height: 36px;
+  background: #0e0f14;
+}
+.chequered-seam span {
+  background: #f7fafb;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-accent-cyan selection:text-light-primary overflow-hidden">
+  <div id="page-curtain" style="position:fixed;inset:0;background:#0f172a;z-index:9999;pointer-events:none;transform:translateY(100%);"></div>
+  <!-- Lumora-style Intro Loader (auto-skipped in headless capture) -->
+  <div id="portfolio-loader" class="portfolio-loader" role="status" aria-label="Memuat Portofolio Dhafin">
+    <div class="w-full flex items-center justify-between font-mono-label text-[11px] uppercase tracking-widest text-dark-on-surface-variant">
+      <span>DHAFIN WICAKSONO</span>
+      <span>PROFILE</span>
+    </div>
+    <div class="flex flex-col items-center gap-3 text-center">
+      <div class="flex items-center gap-2 font-display text-3xl uppercase tracking-tight">
+        <span>DHAFIN</span>
+        <span class="px-2 py-0.5 bg-dark-primary text-dark-on-primary font-mono-label text-sm">PROFILE</span>
+      </div>
+      <p class="font-body text-sm text-dark-on-surface-variant">Software Engineering &amp; UI/UX Portfolio</p>
+    </div>
+    <div class="flex flex-col gap-2.5">
+      <div class="portfolio-loader__track"><div id="portfolio-loader-fill" class="portfolio-loader__fill"></div></div>
+      <div class="flex justify-between font-mono-label text-[11px] uppercase tracking-widest text-dark-on-surface-variant">
+        <span>INITIALIZING</span>
+        <span id="portfolio-loader-count" class="tabular-nums text-dark-on-surface">000</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Smooth Scroll Progress Hairline -->
+  <div class="fixed top-0 inset-x-0 z-50 h-0.5 bg-transparent pointer-events-none" aria-hidden="true">
+    <div id="scroll-progress-bar" class="h-full w-0 bg-accent-cyan transition-[width] duration-75 ease-out"></div>
+  </div>
+
+  <!-- Floating Slide Rail (Wide Desktop) -->
+  <aside class="hidden 2xl:flex fixed right-4 top-1/2 -translate-y-1/2 z-40 flex-col items-end gap-2.5" aria-label="Navigasi slide">
+    <a href="#top" data-slide-target="top" class="slide-dot is-active group flex items-center gap-2 py-0.5">
+      <span class="slide-dot__label font-mono-label text-[10px] uppercase tracking-widest text-light-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">01 HERO</span>
+      <span class="slide-dot__bar w-3 h-0.5 bg-light-outline-variant group-hover:bg-accent-cyan transition-all duration-300"></span>
+    </a>
+    <a href="#proyek" data-slide-target="proyek" class="slide-dot group flex items-center gap-2 py-0.5">
+      <span class="slide-dot__label font-mono-label text-[10px] uppercase tracking-widest text-light-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">02 PROYEK</span>
+      <span class="slide-dot__bar w-3 h-0.5 bg-light-outline-variant group-hover:bg-accent-cyan transition-all duration-300"></span>
+    </a>
+    <a href="#linimasa" data-slide-target="linimasa" class="slide-dot group flex items-center gap-2 py-0.5">
+      <span class="slide-dot__label font-mono-label text-[10px] uppercase tracking-widest text-light-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">03 LINIMASA</span>
+      <span class="slide-dot__bar w-3 h-0.5 bg-light-outline-variant group-hover:bg-accent-cyan transition-all duration-300"></span>
+    </a>
+    <a href="#profil" data-slide-target="profil" class="slide-dot group flex items-center gap-2 py-0.5">
+      <span class="slide-dot__label font-mono-label text-[10px] uppercase tracking-widest text-light-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">04 KEAHLIAN</span>
+      <span class="slide-dot__bar w-3 h-0.5 bg-light-outline-variant group-hover:bg-accent-cyan transition-all duration-300"></span>
+    </a>
+    <a href="#kontak" data-slide-target="kontak" class="slide-dot group flex items-center gap-2 py-0.5">
+      <span class="slide-dot__label font-mono-label text-[10px] uppercase tracking-widest text-light-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">05 KONTAK</span>
+      <span class="slide-dot__bar w-3 h-0.5 bg-light-outline-variant group-hover:bg-accent-cyan transition-all duration-300"></span>
+    </a>
+  </aside>
+
+  <div class="h-[1024px] flex flex-col overflow-hidden" data-stitch-vh="h-[1024px]===h-screen">
+    <!-- Top Architectural Masthead -->
+    <header class="shrink-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg md:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md relative">
+        <a href="#top" class="flex items-center gap-gutter-sm font-display text-title-lg uppercase tracking-tight text-light-on-surface">
+          <span>DHAFIN</span>
+          <span class="px-gutter-xs py-0.5 bg-light-primary text-accent-cyan font-mono-label text-label-sm">PROFILE</span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-gutter-xl" aria-label="Navigasi utama">
+          <a href="#profil" data-nav-slide="3" class="main-nav-link font-label text-label-sm uppercase tracking-wider text-light-on-surface hover:text-accent-cyan transition-colors duration-state-change">Profil</a>
+          <a href="#proyek" data-nav-slide="1" class="main-nav-link font-label text-label-sm uppercase tracking-wider text-light-on-surface hover:text-accent-cyan transition-colors duration-state-change">Proyek</a>
+          <a href="#linimasa" data-nav-slide="2" class="main-nav-link font-label text-label-sm uppercase tracking-wider text-light-on-surface hover:text-accent-cyan transition-colors duration-state-change">Linimasa</a>
+          <a href="#keahlian" data-nav-slide="3" class="main-nav-link font-label text-label-sm uppercase tracking-wider text-light-on-surface hover:text-accent-cyan transition-colors duration-state-change">Keahlian</a>
+          <a href="#kontak" data-nav-slide="4" class="main-nav-link font-label text-label-sm uppercase tracking-wider text-light-on-surface hover:text-accent-cyan transition-colors duration-state-change">Kontak</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- Theme Mode Switcher (Desktop/Tablet) -->
+          <div class="hidden md:inline-flex items-center border border-light-outline-variant bg-light-surface-container-lowest p-0.5" role="group" aria-label="Pilih mode tampilan">
+            <button type="button" data-set-theme="light" aria-pressed="true" class="theme-btn px-2 py-1 font-mono-label text-[11px] uppercase tracking-wider bg-light-primary text-accent-cyan transition-colors duration-state-change">LIGHT</button>
+            <button type="button" data-set-theme="dark" aria-pressed="false" class="theme-btn px-2 py-1 font-mono-label text-[11px] uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">DARK</button>
+            <button type="button" data-set-theme="cyber" aria-pressed="false" class="theme-btn px-2 py-1 font-mono-label text-[11px] uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">CYBER</button>
+            <button type="button" data-set-theme="amber" aria-pressed="false" class="theme-btn px-2 py-1 font-mono-label text-[11px] uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">AMBER</button>
+          </div>
+
+          <!-- Quick Cycle Theme Button (Mobile) -->
+          <button id="cycle-theme-mobile" type="button" aria-label="Ganti mode tema" class="md:hidden inline-flex items-center justify-center w-10 h-10 bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">contrast</span>
+          </button>
+
+          <a href="#kontak" class="hidden sm:inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase tracking-wider text-light-on-surface hover:text-accent-cyan transition-colors duration-state-change">
+            <span class="text-light-on-surface-variant" aria-hidden="true">[</span>
+            <span>Kontak</span>
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+            <span class="text-light-on-surface-variant" aria-hidden="true">]</span>
+          </a>
+
+          <button id="open-mobile-nav" type="button" aria-label="Buka menu navigasi" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-deck-viewport" class="flex-1 min-h-0 overflow-hidden relative">
+      <div id="main-deck-track" class="flex h-full w-full">
+
+        <!-- ===================================================================== -->
+        <!-- SLIDE 0: HERO (LIGHT SURFACE #F7FAFB)                                 -->
+        <!-- ===================================================================== -->
+        <section id="top" data-main-slide="0" class="main-slide is-active w-full h-full shrink-0 overflow-y-auto relative bg-light-surface text-light-on-surface contour-bg-light flex items-center">
+
+      <!-- Hero Grid: Left Identity + Center Portrait + Right Bracket Panels -->
+      <div class="max-w-[1280px] mx-auto px-gutter-lg md:px-gutter-xl pt-12 md:pt-20 pb-14 flex flex-col gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Rail: Driver/Engineer Identity -->
+          <div class="lg:col-span-5 flex flex-col items-start gap-gutter-lg min-w-0">
+            <span class="font-mono-label text-label-sm uppercase tracking-widest text-light-on-surface-variant">PROFILE // JAKARTA</span>
+
+            <h1 class="gsap-word-reveal font-display text-display-lg-mobile md:text-display-lg uppercase text-light-on-surface text-balance">
+              DHAFIN WICAKSONO
+            </h1>
+
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty leading-relaxed">
+              Mahasiswa S1 Computer Science (Software Engineering) BINUS University yang membangun aplikasi web full-stack, prototipe UI/UX, dan sistem AI terapan.
+            </p>
+
+            <ul class="flex flex-col gap-gutter-sm pt-gutter-xs font-label text-label-lg uppercase tracking-wide text-light-on-surface">
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">location_on</span>
+                <span>INDONESIA</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-accent-cyan" aria-hidden="true">school</span>
+                <span>BINUS UNIVERSITY // CS 2024</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">terminal</span>
+                <span>SOFTWARE ENGINEERING &amp; UI/UX</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Center: Portrait Backdrop -->
+          <div class="lg:col-span-4 min-w-0">
+            <figure class="editorial-frame relative border border-light-outline-variant bg-light-surface-container-low overflow-hidden aspect-[4/5]">
+             <img src="./screen.png" alt="Foto profil Dhafin Wahyu Wicaksono" class="w-full h-full object-cover object-top">
+              <figcaption class="absolute inset-x-0 bottom-0 p-gutter-md bg-light-primary text-light-on-primary-container flex items-center justify-between gap-gutter-sm border-t border-dark-outline-variant">
+                <span class="font-label text-label-sm uppercase tracking-wider">DHAFIN WAHYU W.</span>
+                <span class="font-mono-label text-label-sm text-accent-cyan">BINUS CS</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Right Rail: Two Bracket-Cornered Panels -->
+          <div class="lg:col-span-3 flex flex-col gap-gutter-lg min-w-0">
+            <!-- Panel 1: Current Focus -->
+            <div class="relative p-gutter-md bg-light-surface-container-lowest/70">
+              <!-- 4 Corner Brackets -->
+              <svg class="absolute top-0 right-0 w-2.5 h-2.5 text-light-on-surface" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M0 0.5H9.5V10" stroke="currentColor"></path></svg>
+              <svg class="absolute top-0 left-0 w-2.5 h-2.5 text-light-on-surface -scale-x-100" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M0 0.5H9.5V10" stroke="currentColor"></path></svg>
+              <svg class="absolute bottom-0 left-0 w-2.5 h-2.5 text-light-on-surface -scale-100" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M0 0.5H9.5V10" stroke="currentColor"></path></svg>
+              <svg class="absolute bottom-0 right-0 w-2.5 h-2.5 text-light-on-surface -scale-y-100" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M0 0.5H9.5V10" stroke="currentColor"></path></svg>
+
+              <p class="font-mono-label text-label-sm uppercase tracking-wider text-accent-cyan bg-light-primary inline-block px-gutter-xs py-0.5">CURRENT FOCUS</p>
+              <dl class="mt-gutter-md flex flex-col gap-gutter-xs font-label text-label-sm uppercase">
+                <dt class="font-bold text-light-on-surface">SOFTWARE DEV INTERN</dt>
+                <dd class="text-light-on-surface-variant">BINUS UNIVERSITY</dd>
+                <dd class="text-light-on-surface-variant tabular-nums">SEMESTER GENAP 2026</dd>
+              </dl>
+
+              <!-- Architectural Node Mini-Diagram -->
+              <div class="mt-gutter-md flex justify-end">
+                <svg class="w-20 h-12 text-light-on-surface" viewBox="0 0 80 48" fill="none" aria-hidden="true">
+                  <path d="M8 38 L26 14 L52 24 L72 8" stroke="currentColor" stroke-width="1.5"></path>
+                  <path d="M26 14 L44 40 L72 32" stroke="var(--accent-cyan)" stroke-width="1.5" stroke-dasharray="3 3"></path>
+                  <rect x="5" y="35" width="6" height="6" fill="currentColor"></rect>
+                  <rect x="23" y="11" width="6" height="6" fill="var(--accent-cyan)"></rect>
+                  <rect x="49" y="21" width="6" height="6" fill="currentColor"></rect>
+                  <rect x="69" y="5" width="6" height="6" fill="var(--accent-cyan)"></rect>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Panel 2: Engineering Stats -->
+            <div class="relative p-gutter-md bg-light-surface-container-lowest/70">
+              <svg class="absolute top-0 right-0 w-2.5 h-2.5 text-light-on-surface" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M0 0.5H9.5V10" stroke="currentColor"></path></svg>
+              <svg class="absolute top-0 left-0 w-2.5 h-2.5 text-light-on-surface -scale-x-100" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M0 0.5H9.5V10" stroke="currentColor"></path></svg>
+              <svg class="absolute bottom-0 left-0 w-2.5 h-2.5 text-light-on-surface -scale-100" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M0 0.5H9.5V10" stroke="currentColor"></path></svg>
+              <svg class="absolute bottom-0 right-0 w-2.5 h-2.5 text-light-on-surface -scale-y-100" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M0 0.5H9.5V10" stroke="currentColor"></path></svg>
+
+              <p class="font-mono-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">PORTFOLIO STATS</p>
+              <dl class="mt-gutter-md grid grid-cols-3 gap-gutter-sm">
+                <div>
+                  <dt class="font-mono-label text-label-sm uppercase text-light-on-surface-variant">PROYEK</dt>
+                  <dd class="font-display text-headline-md text-light-on-surface tabular-nums mt-gutter-xs">04</dd>
+                </div>
+                <div>
+                  <dt class="font-mono-label text-label-sm uppercase text-light-on-surface-variant">IPK</dt>
+                  <dd class="font-display text-headline-md text-light-on-surface tabular-nums mt-gutter-xs">2.80</dd>
+                </div>
+                <div>
+                  <dt class="font-mono-label text-label-sm uppercase text-light-on-surface-variant">SERTIF</dt>
+                  <dd class="font-display text-headline-md text-light-on-surface tabular-nums mt-gutter-xs">06</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom Hero Actions Bar -->
+        <div class="pt-gutter-lg border-t border-light-outline-variant grid grid-cols-1 sm:grid-cols-3 items-center gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" class="open-cv-modal-btn group inline-flex items-center gap-gutter-sm text-left">
+              <span class="w-9 h-9 bg-light-primary text-accent-cyan inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+              </span>
+              <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface group-hover:text-accent-cyan transition-colors duration-state-change">Buka CV (PDF)</span>
+            </button>
+            <span class="font-mono-label text-label-sm text-light-on-surface-variant tabular-nums">02 HALAMAN</span>
+          </div>
+
+          <div class="flex sm:justify-center">
+            <a href="#proyek" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="chamfer-btn inline-flex items-center justify-center gap-gutter-md px-8 py-3.5 bg-light-primary text-accent-cyan border border-accent-cyan/40 font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change hover:bg-accent-cyan hover:text-light-primary">
+              <span data-design-text-token="label-lg">Lihat Proyek</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="flex items-center sm:justify-end gap-gutter-lg font-label text-label-sm uppercase tracking-wider">
+            <a href="https://github.com/dhafinwahyuw" target="_blank" rel="noopener noreferrer" class="text-light-on-surface hover:text-accent-cyan transition-colors duration-state-change">GitHub</a>
+            <a href="https://www.linkedin.com/in/dhafin-wiicaksono/" target="_blank" rel="noopener noreferrer" class="text-light-on-surface hover:text-accent-cyan transition-colors duration-state-change">LinkedIn</a>
+            <a href="mailto:dhafin.wicaksono@binus.ac.id" class="text-light-on-surface hover:text-accent-cyan transition-colors duration-state-change">Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+      <!-- ===================================================================== -->
+      <!-- SLIDE 1: PROJECTS & ENGINEERING INDEX (DARK SURFACE #0E0F14)          -->
+      <!-- ===================================================================== -->
+      <section id="proyek" data-main-slide="1" class="main-slide w-full h-full shrink-0 overflow-y-auto relative bg-dark-surface text-dark-on-surface telemetry-grid-dark">
+        <!-- Chequered Architectural Seam Transition -->
+        <div class="h-6 w-full chequered-seam border-b border-dark-outline-variant" aria-hidden="true"></div>
+
+        <div class="max-w-[1280px] mx-auto px-gutter-lg md:px-gutter-xl py-16 md:py-20">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg pb-gutter-lg border-b border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span class="font-mono-label text-label-sm uppercase tracking-widest text-dark-primary">KARYA &amp; EKSPERIMEN</span>
+              <h2 class="gsap-word-reveal font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-dark-on-surface">
+                PROYEK PERANGKAT LUNAK TERPILIH
+              </h2>
+            </div>
+          </div>
+
+          <!-- Featured Projects Showcase (Smooth Horizontal Slider) -->
+          <div id="featured-showcase" class="my-8 border border-dark-outline-variant bg-dark-surface-container-lowest p-gutter-md md:p-gutter-lg">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md mb-gutter-md border-b border-dark-outline-variant">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-2 h-2 bg-dark-primary"></span>
+                <span class="font-mono-label text-label-sm uppercase tracking-widest text-dark-primary">FEATURED SHOWCASE</span>
+                <span id="slider-counter" class="font-mono-label text-label-sm text-dark-on-surface-variant tabular-nums">01 / 05</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <div id="slider-dots" class="flex items-center gap-1.5 mr-gutter-xs" role="tablist" aria-label="Pilih slide proyek unggulan">
+                  <button type="button" data-slide-idx="0" aria-label="Slide 1" aria-selected="true" class="slider-dot h-1.5 w-6 bg-dark-primary transition-all duration-300"></button>
+                  <button type="button" data-slide-idx="1" aria-label="Slide 2" aria-selected="false" class="slider-dot h-1.5 w-2.5 bg-dark-outline-variant hover:bg-dark-on-surface-variant transition-all duration-300"></button>
+                  <button type="button" data-slide-idx="2" aria-label="Slide 3" aria-selected="false" class="slider-dot h-1.5 w-2.5 bg-dark-outline-variant hover:bg-dark-on-surface-variant transition-all duration-300"></button>
+                  <button type="button" data-slide-idx="3" aria-label="Slide 4" aria-selected="false" class="slider-dot h-1.5 w-2.5 bg-dark-outline-variant hover:bg-dark-on-surface-variant transition-all duration-300"></button>
+                <button type="button" data-slide-idx="4" aria-label="Slide 5" aria-selected="false" class="slider-dot h-1.5 w-2.5 bg-dark-outline-variant hover:bg-dark-on-surface-variant transition-all duration-300"></button>
+                </div>
+                <button id="slider-prev" type="button" aria-label="Proyek sebelumnya" class="inline-flex items-center justify-center w-9 h-9 bg-dark-surface-container-low text-dark-on-surface border border-dark-outline-variant hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                </button>
+                <button id="slider-next" type="button" aria-label="Proyek berikutnya" class="inline-flex items-center justify-center w-9 h-9 bg-dark-surface-container-low text-dark-on-surface border border-dark-outline-variant hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="featured-slider-viewport" class="overflow-hidden select-none cursor-grab active:cursor-grabbing">
+              <div id="featured-slider-track" class="flex" style="transition: transform 0.65s cubic-bezier(.22, 1, .36, 1); will-change: transform;">
+                <!-- Slide 1: SAINSPEDIA -->
+                <article class="is-slide-active w-full shrink-0 grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg md:p-gutter-xl">
+                  <div class="lg:col-span-7 flex flex-col gap-gutter-md min-w-0">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span class="px-gutter-xs py-0.5 bg-dark-primary text-dark-on-primary font-mono-label text-[11px] uppercase">01 // FEATURED</span>
+                      <span class="font-mono-label text-label-sm uppercase text-dark-on-surface-variant">Web Engineering</span>
+                    </div>
+                    <h3 class="font-display text-headline-lg-mobile md:text-headline-lg uppercase text-dark-on-surface">SAINSPEDIA</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-xl">
+                      Ensiklopedia sains digital dengan indeks topik terstruktur, pencarian instan di sisi klien, dan tata letak baca bebas distraksi untuk pelajar dan mahasiswa.
+                    </p>
+                    <div class="flex flex-wrap gap-gutter-xs">
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Web App</span>
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Frontend</span>
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Vercel</span>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                      <a href="https://sainspedia-project.vercel.app/" target="_blank" rel="noopener noreferrer" class="chamfer-btn inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm bg-dark-primary text-dark-on-primary font-label text-label-sm uppercase tracking-wider hover:bg-dark-primary-container transition-colors duration-state-change">
+                        <span>Buka Aplikasi</span>
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+                      </a>
+                      <button type="button" class="open-detail-btn inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase text-dark-on-surface hover:text-dark-primary" data-id="sainspedia">
+                        <span>Lihat Ringkasan</span>
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="lg:col-span-5 bg-dark-surface-container-lowest border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                    <div class="flex items-center justify-between font-mono-label text-[11px] uppercase text-dark-on-surface-variant">
+                      <span>MODULE // KNOWLEDGE BASE</span>
+                      <span class="text-dark-primary">LIVE</span>
+                    </div>
+                    <svg class="w-full h-28 text-dark-on-surface" viewBox="0 0 280 100" fill="none" aria-hidden="true">
+                      <rect x="8" y="12" width="110" height="76" stroke="currentColor" stroke-opacity="0.25"></rect>
+                      <rect x="132" y="12" width="140" height="32" stroke="#02D2E3" stroke-width="1.5"></rect>
+                      <rect x="132" y="54" width="140" height="34" stroke="currentColor" stroke-opacity="0.25"></rect>
+                      <line x1="20" y1="30" x2="96" y2="30" stroke="#02D2E3" stroke-width="2"></line>
+                      <line x1="20" y1="46" x2="84" y2="46" stroke="currentColor" stroke-opacity="0.4" stroke-width="2"></line>
+                      <line x1="20" y1="62" x2="90" y2="62" stroke="currentColor" stroke-opacity="0.4" stroke-width="2"></line>
+                    </svg>
+                    <p class="font-mono-label text-label-sm text-dark-on-surface-variant">CLIENT-SIDE INDEXING • ZERO-LATENCY SEARCH</p>
+                  </div>
+                </article>
+
+                <!-- Slide 2: REGEX TO DFA (RETO) -->
+                <article class="w-full shrink-0 grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg md:p-gutter-xl">
+                  <div class="lg:col-span-7 flex flex-col gap-gutter-md min-w-0">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span class="px-gutter-xs py-0.5 bg-dark-primary text-dark-on-primary font-mono-label text-[11px] uppercase">02 // FEATURED</span>
+                      <span class="font-mono-label text-label-sm uppercase text-dark-on-surface-variant">Automata &amp; Theory</span>
+                    </div>
+                    <h3 class="font-display text-headline-lg-mobile md:text-headline-lg uppercase text-dark-on-surface">REGEX TO DFA (RETO)</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-xl">
+                      Simulator konversi Regular Expression ke Deterministic Finite Automaton (DFA) lengkap dengan visualisasi graf transisi state dan pengujian string interaktif.
+                    </p>
+                    <div class="flex flex-wrap gap-gutter-xs">
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Formal Language</span>
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Graph Logic</span>
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Vercel</span>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                      <a href="https://reto-dfa-dhafinwahyu.vercel.app/dhafinwahyuAppRetoDFa" target="_blank" rel="noopener noreferrer" class="chamfer-btn inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm bg-dark-primary text-dark-on-primary font-label text-label-sm uppercase tracking-wider hover:bg-dark-primary-container transition-colors duration-state-change">
+                        <span>Buka Aplikasi</span>
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+                      </a>
+                      <button type="button" class="open-detail-btn inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase text-dark-on-surface hover:text-dark-primary" data-id="reto-dfa">
+                        <span>Lihat Ringkasan</span>
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="lg:col-span-5 bg-dark-surface-container-lowest border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                    <div class="flex items-center justify-between font-mono-label text-[11px] uppercase text-dark-on-surface-variant">
+                      <span>MODULE // STATE GRAPH</span>
+                      <span class="text-dark-primary">LIVE</span>
+                    </div>
+                    <svg class="w-full h-28 text-dark-on-surface" viewBox="0 0 280 100" fill="none" aria-hidden="true">
+                      <circle cx="48" cy="50" r="18" stroke="currentColor" stroke-width="1.5"></circle>
+                      <circle cx="140" cy="28" r="18" stroke="#02D2E3" stroke-width="1.5"></circle>
+                      <circle cx="232" cy="50" r="18" stroke="#02D2E3" stroke-width="1.5"></circle>
+                      <circle cx="232" cy="50" r="13" stroke="#02D2E3" stroke-width="1"></circle>
+                      <path d="M66 44 L122 32" stroke="currentColor" stroke-width="1.5"></path>
+                      <path d="M158 32 L214 44" stroke="#02D2E3" stroke-width="1.5"></path>
+                      <path d="M66 56 L214 56" stroke="currentColor" stroke-opacity="0.35" stroke-dasharray="4 4"></path>
+                    </svg>
+                    <p class="font-mono-label text-label-sm text-dark-on-surface-variant">NFA → DFA SUBSET CONSTRUCTION</p>
+                  </div>
+                </article>
+
+                <!-- Slide 3: WEB PERFORMANCE TESTER -->
+                <article class="w-full shrink-0 grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg md:p-gutter-xl">
+                  <div class="lg:col-span-7 flex flex-col gap-gutter-md min-w-0">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span class="px-gutter-xs py-0.5 bg-dark-primary text-dark-on-primary font-mono-label text-[11px] uppercase">03 // FEATURED</span>
+                      <span class="font-mono-label text-label-sm uppercase text-dark-on-surface-variant">Web Engineering</span>
+                    </div>
+                    <h3 class="font-display text-headline-lg-mobile md:text-headline-lg uppercase text-dark-on-surface">WEB PERFORMANCE TESTER</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-xl">
+                      Alat diagnostik performa web berbasis Python dan Streamlit untuk mengukur waktu respons server, latensi HTTP, serta beban muat halaman secara real-time.
+                    </p>
+                    <div class="flex flex-wrap gap-gutter-xs">
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Python</span>
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Streamlit</span>
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Diagnostics</span>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                      <a href="https://web-perf-tester-nvedekjkjggqz8r8ous53i.streamlit.app/w" target="_blank" rel="noopener noreferrer" class="chamfer-btn inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm bg-dark-primary text-dark-on-primary font-label text-label-sm uppercase tracking-wider hover:bg-dark-primary-container transition-colors duration-state-change">
+                        <span>Buka Aplikasi</span>
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+                      </a>
+                      <button type="button" class="open-detail-btn inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase text-dark-on-surface hover:text-dark-primary" data-id="web-perf">
+                        <span>Lihat Ringkasan</span>
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="lg:col-span-5 bg-dark-surface-container-lowest border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                    <div class="flex items-center justify-between font-mono-label text-[11px] uppercase text-dark-on-surface-variant">
+                      <span>MODULE // TELEMETRY BENCH</span>
+                      <span class="text-dark-primary">LIVE</span>
+                    </div>
+                    <svg class="w-full h-28 text-dark-on-surface" viewBox="0 0 280 100" fill="none" aria-hidden="true">
+                      <polyline points="12,78 58,64 104,70 150,36 196,42 242,18 268,24" stroke="#02D2E3" stroke-width="2" fill="none"></polyline>
+                      <line x1="12" y1="86" x2="268" y2="86" stroke="currentColor" stroke-opacity="0.25"></line>
+                      <rect x="54" y="60" width="8" height="8" fill="currentColor"></rect>
+                      <rect x="146" y="32" width="8" height="8" fill="#02D2E3"></rect>
+                      <rect x="238" y="14" width="8" height="8" fill="#02D2E3"></rect>
+                    </svg>
+                    <p class="font-mono-label text-label-sm text-dark-on-surface-variant">HTTP LATENCY &amp; PAYLOAD PROFILER</p>
+                  </div>
+                </article>
+
+                <!-- Slide 4: DETEKSI PARU-PARU X-RAY -->
+                <article class="w-full shrink-0 grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg md:p-gutter-xl">
+                  <div class="lg:col-span-7 flex flex-col gap-gutter-md min-w-0">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span class="px-gutter-xs py-0.5 bg-dark-primary text-dark-on-primary font-mono-label text-[11px] uppercase">04 // FEATURED</span>
+                      <span class="font-mono-label text-label-sm uppercase text-dark-on-surface-variant">AI &amp; Computer Vision</span>
+                    </div>
+                    <h3 class="font-display text-headline-lg-mobile md:text-headline-lg uppercase text-dark-on-surface">DETEKSI PARU-PARU X-RAY</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-xl">
+                      Aplikasi klasifikasi citra radiografi dada berbasis Deep Learning untuk membantu skrining awal kondisi paru-paru secara cepat lewat antarmuka unggah gambar.
+                    </p>
+                    <div class="flex flex-wrap gap-gutter-xs">
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Deep Learning</span>
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Python</span>
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Streamlit</span>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                      <a href="https://xrayappdhafindeteksiparuparu.streamlit.app/" target="_blank" rel="noopener noreferrer" class="chamfer-btn inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm bg-dark-primary text-dark-on-primary font-label text-label-sm uppercase tracking-wider hover:bg-dark-primary-container transition-colors duration-state-change">
+                        <span>Buka Aplikasi</span>
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+                      </a>
+                      <button type="button" class="open-detail-btn inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase text-dark-on-surface hover:text-dark-primary" data-id="xray-lung">
+                        <span>Lihat Ringkasan</span>
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="lg:col-span-5 bg-dark-surface-container-lowest border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                    <div class="flex items-center justify-between font-mono-label text-[11px] uppercase text-dark-on-surface-variant">
+                      <span>MODULE // VISION INFERENCE</span>
+                      <span class="text-dark-primary">LIVE</span>
+                    </div>
+                    <svg class="w-full h-28 text-dark-on-surface" viewBox="0 0 280 100" fill="none" aria-hidden="true">
+                      <rect x="65" y="14" width="150" height="72" stroke="currentColor" stroke-opacity="0.3"></rect>
+                      <path d="M65 28 V14 H79 M201 14 H215 V28 M65 72 V86 H79 M201 86 H215 V72" stroke="#02D2E3" stroke-width="2"></path>
+                      <circle cx="140" cy="50" r="22" stroke="#02D2E3" stroke-width="1.5" stroke-dasharray="4 3"></circle>
+                      <line x1="85" y1="50" x2="195" y2="50" stroke="#02D2E3" stroke-opacity="0.5"></line>
+                    </svg>
+                    <p class="font-mono-label text-label-sm text-dark-on-surface-variant">CNN RADIOGRAPH CLASSIFICATION</p>
+                  </div>
+                </article>
+              <!-- Slide 5: LUMÉA -->
+                <article class="w-full shrink-0 grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg md:p-gutter-xl">
+                  <div class="lg:col-span-7 flex flex-col gap-gutter-md min-w-0">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span class="px-gutter-xs py-0.5 bg-dark-primary text-dark-on-primary font-mono-label text-[11px] uppercase">05 // FEATURED</span>
+                      <span class="font-mono-label text-label-sm uppercase text-dark-on-surface-variant">Web Engineering</span>
+                    </div>
+                    <h3 class="font-display text-headline-lg-mobile md:text-headline-lg uppercase text-dark-on-surface">LUMÉA</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-xl">
+                      Web personal color analysis dan harmonic styling berbasis ruang warna CIELAB (L*a*b*) dan 12 sub-season, lengkap dengan digital drape, Digital Color Passport, serta pengecekan warna ΔE2000.
+                    </p>
+                    <div class="flex flex-wrap gap-gutter-xs">
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Color Science</span>
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Web App</span>
+                      <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">UI/UX</span>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                      <a href="https://adistyasavira.github.io/lumea/" target="_blank" rel="noopener noreferrer" class="chamfer-btn inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm bg-dark-primary text-dark-on-primary font-label text-label-sm uppercase tracking-wider hover:bg-dark-primary-container transition-colors duration-state-change">
+                        <span>Buka Aplikasi</span>
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+                      </a>
+                      <button type="button" class="open-detail-btn inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase text-dark-on-surface hover:text-dark-primary" data-id="lumea">
+                        <span>Lihat Ringkasan</span>
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="lg:col-span-5 bg-dark-surface-container-lowest border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                    <div class="flex items-center justify-between font-mono-label text-[11px] uppercase text-dark-on-surface-variant">
+                      <span>MODULE // CIELAB &amp; ΔE2000</span>
+                      <span class="text-dark-primary">LIVE</span>
+                    </div>
+                    <svg class="w-full h-28 text-dark-on-surface" viewBox="0 0 280 100" fill="none" aria-hidden="true">
+                      <circle cx="80" cy="50" r="26" stroke="#02D2E3" stroke-width="1.5"></circle>
+                      <circle cx="140" cy="50" r="26" stroke="currentColor" stroke-opacity="0.45"></circle>
+                      <circle cx="200" cy="50" r="26" stroke="#02D2E3" stroke-width="1.5" stroke-dasharray="4 3"></circle>
+                    </svg>
+                    <p class="font-mono-label text-label-sm text-dark-on-surface-variant">12 SUB-SEASON PALETTES • COLOR PASSPORT</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category Filter Chips -->
+          <div class="flex flex-wrap items-center gap-gutter-sm my-8" role="group" aria-label="Filter kategori proyek">
+            <button type="button" data-filter="all" aria-pressed="true" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs bg-dark-primary text-dark-on-primary font-label text-label-sm uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">Semua Proyek</span>
+            </button>
+            <button type="button" data-filter="Web Engineering" aria-pressed="false" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs bg-dark-surface-container-low text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm uppercase tracking-wider transition-colors duration-state-change hover:border-dark-primary hover:text-dark-primary">
+              <span data-design-text-token="label-sm">Web Engineering</span>
+            </button>
+            <button type="button" data-filter="AI &amp; Computer Vision" aria-pressed="false" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs bg-dark-surface-container-low text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm uppercase tracking-wider transition-colors duration-state-change hover:border-dark-primary hover:text-dark-primary">
+              <span data-design-text-token="label-sm">AI &amp; Computer Vision</span>
+            </button>
+            <button type="button" data-filter="Automata &amp; Theory" aria-pressed="false" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs bg-dark-surface-container-low text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm uppercase tracking-wider transition-colors duration-state-change hover:border-dark-primary hover:text-dark-primary">
+              <span data-design-text-token="label-sm">Automata &amp; Theory</span>
+            </button>
+          </div>
+
+          <!-- Architectural Project Index -->
+          <div id="projects-grid" class="border-t border-dark-outline-variant divide-y divide-dark-outline-variant">
+            <article data-category="Web Engineering" data-project-id="sainspedia" class="project-card group py-gutter-xl md:py-10 px-gutter-md grid grid-cols-1 lg:grid-cols-12 gap-gutter-md lg:gap-gutter-lg items-start transition-colors duration-state-change hover:bg-dark-surface-container-low">
+              <div class="lg:col-span-4 flex flex-col gap-gutter-xs min-w-0">
+                <span class="font-mono-label text-[11px] uppercase tracking-widest text-dark-on-surface-variant">01 // CATALOGUE</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-dark-on-surface group-hover:text-dark-primary transition-colors duration-state-change">SAINSPEDIA</h3>
+                <p data-design-text-token="label-sm" class="font-mono-label text-label-sm uppercase text-dark-primary">Web Engineering</p>
+              </div>
+              <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty leading-relaxed">
+                  Ensiklopedia sains digital dengan indeks topik terstruktur, pencarian cepat di sisi klien, dan tata letak baca yang rapi tanpa distraksi.
+                </p>
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Web App</span>
+                  <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Frontend</span>
+                  <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Vercel</span>
+                </div>
+              </div>
+              <div class="lg:col-span-3 flex lg:flex-col lg:items-end justify-between gap-gutter-sm pt-gutter-xs lg:pt-0">
+                <a href="https://sainspedia-project.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase text-dark-primary hover:underline">
+                  <span data-design-text-token="label-lg">Buka Aplikasi</span>
+                  <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true">arrow_outward</span>
+                </a>
+                <button type="button" class="open-detail-btn inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase text-dark-on-surface-variant hover:text-dark-primary" data-id="sainspedia">
+                  <span>Lihat Ringkasan</span>
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <article data-category="Automata &amp; Theory" data-project-id="reto-dfa" class="project-card group py-gutter-xl md:py-10 px-gutter-md grid grid-cols-1 lg:grid-cols-12 gap-gutter-md lg:gap-gutter-lg items-start transition-colors duration-state-change hover:bg-dark-surface-container-low">
+              <div class="lg:col-span-4 flex flex-col gap-gutter-xs min-w-0">
+                <span class="font-mono-label text-[11px] uppercase tracking-widest text-dark-on-surface-variant">02 // CATALOGUE</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-dark-on-surface group-hover:text-dark-primary transition-colors duration-state-change">REGEX TO DFA (RETO)</h3>
+                <p data-design-text-token="label-sm" class="font-mono-label text-label-sm uppercase text-dark-primary">Automata &amp; Theory</p>
+              </div>
+              <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty leading-relaxed">
+                  Simulator konversi Regular Expression menjadi Deterministic Finite Automaton (DFA) lengkap dengan graf transisi state dan uji string secara langsung.
+                </p>
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Formal Language</span>
+                  <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Graph Logic</span>
+                  <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Vercel</span>
+                </div>
+              </div>
+              <div class="lg:col-span-3 flex lg:flex-col lg:items-end justify-between gap-gutter-sm pt-gutter-xs lg:pt-0">
+                <a href="https://reto-dfa-dhafinwahyu.vercel.app/dhafinwahyuAppRetoDFa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase text-dark-primary hover:underline">
+                  <span data-design-text-token="label-lg">Buka Aplikasi</span>
+                  <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true">arrow_outward</span>
+                </a>
+                <button type="button" class="open-detail-btn inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase text-dark-on-surface-variant hover:text-dark-primary" data-id="reto-dfa">
+                  <span>Lihat Ringkasan</span>
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <article data-category="Web Engineering" data-project-id="web-perf" class="project-card group py-gutter-xl md:py-10 px-gutter-md grid grid-cols-1 lg:grid-cols-12 gap-gutter-md lg:gap-gutter-lg items-start transition-colors duration-state-change hover:bg-dark-surface-container-low">
+              <div class="lg:col-span-4 flex flex-col gap-gutter-xs min-w-0">
+                <span class="font-mono-label text-[11px] uppercase tracking-widest text-dark-on-surface-variant">03 // CATALOGUE</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-dark-on-surface group-hover:text-dark-primary transition-colors duration-state-change">WEB PERFORMANCE TESTER</h3>
+                <p data-design-text-token="label-sm" class="font-mono-label text-label-sm uppercase text-dark-primary">Web Engineering</p>
+              </div>
+              <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty leading-relaxed">
+                  Alat uji performa web berbasis Python dan Streamlit untuk mengukur waktu respons server, latensi HTTP, serta beban muat halaman secara cepat.
+                </p>
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Python</span>
+                  <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Streamlit</span>
+                  <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Diagnostics</span>
+                </div>
+              </div>
+              <div class="lg:col-span-3 flex lg:flex-col lg:items-end justify-between gap-gutter-sm pt-gutter-xs lg:pt-0">
+                <a href="https://web-perf-tester-nvedekjkjggqz8r8ous53i.streamlit.app/w" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase text-dark-primary hover:underline">
+                  <span data-design-text-token="label-lg">Buka Aplikasi</span>
+                  <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true">arrow_outward</span>
+                </a>
+                <button type="button" class="open-detail-btn inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase text-dark-on-surface-variant hover:text-dark-primary" data-id="web-perf">
+                  <span>Lihat Ringkasan</span>
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <article data-category="AI &amp; Computer Vision" data-project-id="xray-lung" class="project-card group py-gutter-xl md:py-10 px-gutter-md grid grid-cols-1 lg:grid-cols-12 gap-gutter-md lg:gap-gutter-lg items-start transition-colors duration-state-change hover:bg-dark-surface-container-low">
+              <div class="lg:col-span-4 flex flex-col gap-gutter-xs min-w-0">
+                <span class="font-mono-label text-[11px] uppercase tracking-widest text-dark-on-surface-variant">04 // CATALOGUE</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-dark-on-surface group-hover:text-dark-primary transition-colors duration-state-change">DETEKSI PARU-PARU X-RAY</h3>
+                <p data-design-text-token="label-sm" class="font-mono-label text-label-sm uppercase text-dark-primary">AI &amp; Computer Vision</p>
+              </div>
+              <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty leading-relaxed">
+                  Aplikasi klasifikasi citra X-Ray dada berbasis Deep Learning untuk membantu skrining awal kondisi paru-paru lewat antarmuka unggah gambar di Streamlit.
+                </p>
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Deep Learning</span>
+                  <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Python</span>
+                  <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Streamlit</span>
+                </div>
+              </div>
+              <div class="lg:col-span-3 flex lg:flex-col lg:items-end justify-between gap-gutter-sm pt-gutter-xs lg:pt-0">
+                <a href="https://xrayappdhafindeteksiparuparu.streamlit.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase text-dark-primary hover:underline">
+                  <span data-design-text-token="label-lg">Buka Aplikasi</span>
+                  <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true">arrow_outward</span>
+                </a>
+                <button type="button" class="open-detail-btn inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase text-dark-on-surface-variant hover:text-dark-primary" data-id="xray-lung">
+                  <span>Lihat Ringkasan</span>
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+            <article data-category="Web Engineering" data-project-id="lumea" class="project-card group py-gutter-xl md:py-10 px-gutter-md grid grid-cols-1 lg:grid-cols-12 gap-gutter-md lg:gap-gutter-lg items-start transition-colors duration-state-change hover:bg-dark-surface-container-low">
+                <div class="lg:col-span-4 flex flex-col gap-gutter-xs min-w-0">
+                  <span class="font-mono-label text-[11px] uppercase tracking-widest text-dark-on-surface-variant">05 // CATALOGUE</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-dark-on-surface group-hover:text-dark-primary transition-colors duration-state-change">LUMÉA</h3>
+                  <p data-design-text-token="label-sm" class="font-mono-label text-label-sm uppercase text-dark-primary">Web Engineering</p>
+                </div>
+                <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty leading-relaxed">
+                    Web personal color analysis dan harmonic styling berbasis ruang warna CIELAB (L*a*b*) dan 12 sub-season, lengkap dengan digital drape, Digital Color Passport, serta pengecekan warna ΔE2000.
+                  </p>
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Color Science</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">Web App</span>
+                    <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">UI/UX</span>
+                  </div>
+                </div>
+                <div class="lg:col-span-3 flex lg:flex-col lg:items-end justify-between gap-gutter-sm pt-gutter-xs lg:pt-0">
+                  <a href="https://adistyasavira.github.io/lumea/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase text-dark-primary hover:underline">
+                    <span data-design-text-token="label-lg">Buka Aplikasi</span>
+                    <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true">arrow_outward</span>
+                  </a>
+                  <button type="button" class="open-detail-btn inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase text-dark-on-surface-variant hover:text-dark-primary" data-id="lumea">
+                    <span>Lihat Ringkasan</span>
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================== -->
+      <!-- SLIDE 2: CAREER TIMELINE WITH CENTER PROGRESS RAIL (DARK #090A0B)     -->
+      <!-- ===================================================================== -->
+      <section id="linimasa" data-main-slide="2" class="main-slide w-full h-full shrink-0 overflow-y-auto bg-dark-surface-container-lowest text-dark-on-surface py-12 md:py-16">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg md:px-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg pb-gutter-lg mb-12 border-b border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono-label text-label-sm uppercase tracking-widest text-dark-primary">FROM CAMPUS TO CODE</span>
+              <h2 class="gsap-word-reveal font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-dark-on-surface">
+                PERJALANAN &amp; PENGALAMAN
+              </h2>
+            </div>
+            <a href="../skills-experience/SkillsAndExperienceTimeline.html" class="inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase tracking-wider text-dark-primary hover:underline">
+              <span>Lihat Linimasa Lengkap</span>
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Center Progress Rail Timeline -->
+          <div class="relative">
+            <!-- Center Vertical Rail (Desktop) -->
+            <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px -translate-x-1/2 bg-dark-outline-variant" aria-hidden="true"></div>
+
+            <div class="flex flex-col gap-10 md:gap-12">
+              <!-- Milestone 1 (Left) -->
+              <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-md relative">
+                <div class="md:col-span-5 md:text-right">
+                  <div class="chamfer-plate bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg inline-block w-full text-left">
+                    <span class="font-display text-headline-md text-dark-on-surface-variant tabular-nums">2024</span>
+                    <h3 class="font-title text-title-lg uppercase text-dark-on-surface mt-gutter-xs">SMAN 1 TAMBUN SELATAN &amp; BINUS UNIVERSITY</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs text-pretty">
+                      Lulus SMAN 1 Tambun Selatan (TIK, Matematika, Biologi, Kimia) dan melanjutkan S1 Computer Science (Software Engineering) di BINUS University (IPK 2.80 / 4.00).
+                    </p>
+                  </div>
+                </div>
+                <div class="hidden md:flex md:col-span-2 justify-center relative z-10">
+                  <span class="w-3.5 h-3.5 bg-dark-primary border-2 border-dark-surface-container-lowest"></span>
+                </div>
+                <div class="hidden md:block md:col-span-5"></div>
+              </div>
+
+              <!-- Milestone 2 (Right) -->
+              <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-md relative">
+                <div class="hidden md:block md:col-span-5"></div>
+                <div class="hidden md:flex md:col-span-2 justify-center relative z-10">
+                  <span class="w-3.5 h-3.5 bg-dark-on-surface border-2 border-dark-surface-container-lowest"></span>
+                </div>
+                <div class="md:col-span-5">
+                  <div class="chamfer-plate bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg">
+                    <span class="font-display text-headline-md text-dark-on-surface-variant tabular-nums">2024 — SEKARANG</span>
+                    <h3 class="font-title text-title-lg uppercase text-dark-on-surface mt-gutter-xs">KAMPOENG KOE SEI &amp; RESTO</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs text-pretty">
+                      Barista, Designer &amp; Social Media. Merancang konten digital restoran, mengelola desain &amp; marketplace suku cadang motor, serta meracik espresso dan manual brew.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Milestone 3 (Left) -->
+              <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-md relative">
+                <div class="md:col-span-5">
+                  <div class="chamfer-plate bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg">
+                    <span class="font-display text-headline-md text-dark-primary tabular-nums">2025</span>
+                    <h3 class="font-title text-title-lg uppercase text-dark-on-surface mt-gutter-xs">GOLD MEDALIST CLOUD COMPUTING &amp; BIZTECH MC</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs text-pretty">
+                      Meraih Gold Medalist National Cloud Computing (Okt 2025), memandu rangkaian acara teknologi BIZTECH 2025 sebagai Master of Ceremony, serta Gold Medalist Beelingua (Okt 2024).
+                    </p>
+                  </div>
+                </div>
+                <div class="hidden md:flex md:col-span-2 justify-center relative z-10">
+                  <span class="w-3.5 h-3.5 bg-dark-primary border-2 border-dark-surface-container-lowest"></span>
+                </div>
+                <div class="hidden md:block md:col-span-5"></div>
+              </div>
+
+              <!-- Milestone 4 (Right) -->
+              <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-md relative">
+                <div class="hidden md:block md:col-span-5"></div>
+                <div class="hidden md:flex md:col-span-2 justify-center relative z-10">
+                  <span class="w-3.5 h-3.5 bg-dark-on-surface border-2 border-dark-surface-container-lowest"></span>
+                </div>
+                <div class="md:col-span-5">
+                  <div class="chamfer-plate bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg">
+                    <span class="font-display text-headline-md text-dark-on-surface-variant tabular-nums">2025 — 2026</span>
+                    <h3 class="font-title text-title-lg uppercase text-dark-on-surface mt-gutter-xs">BINUS COMPUTER CLUB (BNCC) BEKASI</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs text-pretty">
+                      Merancang dan menjalankan program workshop teknologi/AI, mengelola komunikasi pembicara eksternal, serta mendorong peningkatan pendaftar hingga +20% melampaui target awal.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Milestone 5 (Left) -->
+              <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-md relative">
+                <div class="md:col-span-5">
+                  <div class="chamfer-plate bg-dark-surface-container-low border border-dark-primary p-gutter-lg">
+                    <span class="font-display text-headline-md text-dark-primary tabular-nums">2026</span>
+                    <h3 class="font-title text-title-lg uppercase text-dark-on-surface mt-gutter-xs">EDUCATION COUNSELLOR &amp; PENGABDIAN MASYARAKAT</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs text-pretty">
+                      Part-time Education Counsellor di BINUS University, mendampingi dosen SoCS melatih 30+ guru PAUD (Mar 2026), membangun Personal Color Analysis (Mei 2026), dan aktif di Basket BINUS Bekasi.
+                    </p>
+                  </div>
+                </div>
+                <div class="hidden md:flex md:col-span-2 justify-center relative z-10">
+                  <span class="w-4 h-4 bg-dark-primary border-2 border-dark-surface-container-lowest"></span>
+                </div>
+                <div class="hidden md:block md:col-span-5"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================== -->
+      <!-- SLIDE 3: CAPABILITIES, CV & TECHNICAL STACK (LIGHT SURFACE #F7FAFB)   -->
+      <!-- ===================================================================== -->
+      <section id="profil" data-main-slide="3" class="main-slide w-full h-full shrink-0 overflow-y-auto bg-light-surface text-light-on-surface contour-bg-light py-12 md:py-16">
+        <div id="keahlian" class="max-w-[1280px] mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10">
+
+          <!-- Top Profile & CV Summary -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end pb-gutter-lg border-b border-light-outline-variant">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-md min-w-0">
+              <span class="font-mono-label text-label-sm uppercase tracking-widest text-light-on-surface-variant">LATAR BELAKANG &amp; KEAHLIAN</span>
+              <h2 class="gsap-word-reveal font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-light-on-surface">
+                KEAHLIAN &amp; KOLABORASI
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Terbiasa bekerja lintas desain dan kode dalam proyek tim end-to-end—mulai dari riset UI/UX di Figma hingga pengembangan web full-stack dan sistem pendukung keputusan berbasis AI. Terbuka untuk peluang magang Software Development.
+              </p>
+            </div>
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md min-w-0">
+              <div class="py-gutter-sm border-y border-light-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono-label text-label-sm uppercase text-light-on-surface-variant">Bahasa</span>
+                  <span class="font-body text-body-md text-light-on-surface">Indonesia (Native), English (Proficient)</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono-label text-label-sm uppercase text-light-on-surface-variant">Sertifikasi</span>
+                  <span class="font-body text-body-md text-light-on-surface">Dicoding (AI, Cloud, UX, Python, Java, C)</span>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <a href="./cv.pdf" target="_blank" rel="noopener noreferrer" class="open-cv-modal-btn chamfer-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-accent-cyan font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change hover:bg-accent-cyan hover:text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">picture_as_pdf</span>
+                  <span data-design-text-token="label-lg">Buka CV Lengkap (PDF)</span>
+                </a>
+                <a href="#kontak" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg uppercase tracking-wider hover:border-accent-cyan hover:text-accent-cyan transition-colors duration-state-change">
+                  <span>Hubungi Langsung</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5-Block Technical Stack Strip (Dark Band) -->
+          <div class="bg-dark-surface text-dark-on-surface border border-dark-outline-variant p-gutter-lg">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md">
+              <div class="border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono-label text-label-sm text-dark-on-surface-variant">01 // LANGUAGES</span>
+                <p class="font-title text-title-md uppercase text-dark-on-surface">JAVA, C, PYTHON, JS</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant">HTML, CSS, PHP, SQL</p>
+              </div>
+              <div class="border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono-label text-label-sm text-dark-on-surface-variant">02 // FRONTEND</span>
+                <p class="font-title text-title-md uppercase text-dark-on-surface">WEB ENGINEERING</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant">Responsive UI, Canvas</p>
+              </div>
+              <div class="border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono-label text-label-sm text-dark-on-surface-variant">03 // AI &amp; DATA</span>
+                <p class="font-title text-title-md uppercase text-dark-on-surface">DEEP LEARNING</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant">Streamlit, Prompt Eng.</p>
+              </div>
+              <div class="border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono-label text-label-sm text-dark-on-surface-variant">04 // DESIGN</span>
+                <p class="font-title text-title-md uppercase text-dark-on-surface">UI/UX &amp; FIGMA</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant">Wireframe, Prototyping</p>
+              </div>
+              <div class="relative border border-dark-primary bg-dark-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono-label text-label-sm text-dark-primary">05 // STATUS AKTIF</span>
+                <p class="font-title text-title-md uppercase text-dark-on-surface">INTERNSHIP 2026</p>
+                <p class="font-body text-body-md text-dark-primary">Software Dev — Open</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===================================================================== -->
+      <!-- SLIDE 4: KONTAK & FOOTER SIGN-OFF                                     -->
+      <!-- ===================================================================== -->
+      <section id="kontak" data-main-slide="4" class="main-slide w-full h-full shrink-0 overflow-y-auto bg-light-surface text-light-on-surface contour-bg-light flex flex-col justify-between">
+        <div class="max-w-[1280px] w-full mx-auto px-gutter-lg md:px-gutter-xl py-10 md:py-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md min-w-0">
+            <span class="font-mono-label text-label-sm uppercase tracking-widest text-light-on-surface-variant">05 // KONTAK &amp; KOLABORASI</span>
+            <h2 class="gsap-word-reveal font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-light-on-surface">
+              TERHUBUNG LANGSUNG
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Silakan hubungi untuk peluang magang Software Development, kolaborasi proyek web, atau diskusi riset AI.
+            </p>
+            <div class="border-t border-light-outline-variant divide-y divide-light-outline-variant">
+              <a href="mailto:dhafin.wicaksono@binus.ac.id" class="group py-gutter-sm flex items-center justify-between gap-gutter-md">
+                <span class="font-label text-label-sm uppercase text-light-on-surface group-hover:text-accent-cyan transition-colors duration-state-change">Email — dhafin.wicaksono@binus.ac.id</span>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">arrow_outward</span>
+              </a>
+              <a href="https://wa.me/6285811237820" target="_blank" rel="noopener noreferrer" class="group py-gutter-sm flex items-center justify-between gap-gutter-md">
+                <span class="font-label text-label-sm uppercase text-light-on-surface group-hover:text-accent-cyan transition-colors duration-state-change tabular-nums">WhatsApp — 085811237820</span>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">arrow_outward</span>
+              </a>
+              <a href="https://github.com/dhafinwahyuw" target="_blank" rel="noopener noreferrer" class="group py-gutter-sm flex items-center justify-between gap-gutter-md">
+                <span class="font-label text-label-sm uppercase text-light-on-surface group-hover:text-accent-cyan transition-colors duration-state-change">GitHub — github.com/dhafinwahyuw</span>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">arrow_outward</span>
+              </a>
+              <a href="https://www.linkedin.com/in/dhafin-wiicaksono/" target="_blank" rel="noopener noreferrer" class="group py-gutter-sm flex items-center justify-between gap-gutter-md">
+                <span class="font-label text-label-sm uppercase text-light-on-surface group-hover:text-accent-cyan transition-colors duration-state-change">LinkedIn — Dhafin Wahyu Wicaksono</span>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl">
+            <header class="pb-gutter-md mb-gutter-lg border-b border-light-outline-variant">
+              <h3 class="font-headline text-headline-md uppercase text-light-on-surface">KIRIM PESAN LANGSUNG</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Tulis pesan singkat Anda dan lanjutkan obrolan langsung di WhatsApp.</p>
+            </header>
+
+            <form id="wa-contact-form" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="contact-name" class="font-label text-label-sm uppercase text-light-on-surface">Nama Anda</label>
+                  <input id="contact-name" type="text" required placeholder="Contoh: Raka Pratama" class="border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="contact-topic" class="font-label text-label-sm uppercase text-light-on-surface">Topik</label>
+                  <select id="contact-topic" class="border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+                    <option value="Peluang Magang / Kerja">Peluang Magang / Kerja</option>
+                    <option value="Kolaborasi Proyek Web">Kolaborasi Proyek Web</option>
+                    <option value="Diskusi Riset / AI">Diskusi Riset / AI</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="contact-message" class="font-label text-label-sm uppercase text-light-on-surface">Pesan</label>
+                <textarea id="contact-message" rows="3" required placeholder="Ceritakan singkat kebutuhan atau proyek yang ingin didiskusikan..." class="border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary"></textarea>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+                <span class="font-mono-label text-label-sm text-light-on-surface-variant tabular-nums">TERHUBUNG KE +62 858-1123-7820</span>
+                <button type="submit" class="chamfer-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-accent-cyan font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change hover:bg-accent-cyan hover:text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  <span data-design-text-token="label-lg">Kirim via WhatsApp</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Footer Sign-Off -->
+        <footer class="bg-accent-cyan p-3 md:p-4">
+          <div class="bg-dark-surface text-dark-on-surface contour-bg-dark max-w-[1280px] mx-auto px-gutter-lg md:px-gutter-xl py-8 md:py-10 flex flex-col gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+              <div class="md:col-span-8 flex flex-col gap-gutter-xs">
+                <span class="font-mono-label text-label-sm uppercase tracking-widest text-dark-primary">DHAFIN WAHYU WICAKSONO</span>
+                <h2 class="font-display text-headline-lg-mobile md:text-headline-lg uppercase text-dark-on-surface text-balance">
+                  KEEP BUILDING FORWARD
+                </h2>
+              </div>
+
+              <nav class="md:col-span-4 flex flex-wrap gap-gutter-md md:justify-end font-display text-title-lg uppercase" aria-label="Navigasi footer">
+                <a href="#top" class="text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change">Beranda</a>
+                <a href="#proyek" class="text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change">Proyek</a>
+                <a href="#linimasa" class="text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change">Linimasa</a>
+                <a href="#profil" class="text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change">Keahlian</a>
+              </nav>
+            </div>
+
+            <div class="pt-gutter-md border-t border-dark-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+              <p class="font-mono-label text-label-sm uppercase text-dark-on-surface-variant">© 2026 DHAFIN WAHYU WICAKSONO — BINUS UNIVERSITY COMPUTER SCIENCE</p>
+              <div class="flex flex-wrap items-center gap-gutter-lg font-mono-label text-label-sm uppercase">
+                <a href="https://wa.me/6285811237820" target="_blank" rel="noopener noreferrer" class="text-dark-on-surface-variant hover:text-dark-primary">WhatsApp</a>
+                <a href="https://github.com/dhafinwahyuw" target="_blank" rel="noopener noreferrer" class="text-dark-on-surface-variant hover:text-dark-primary">GitHub</a>
+                <a href="https://www.linkedin.com/in/dhafin-wiicaksono/" target="_blank" rel="noopener noreferrer" class="text-dark-on-surface-variant hover:text-dark-primary">LinkedIn</a>
+              </div>
+            </div>
+          </div>
+        </footer>
+      </section>
+
+      </div>
+    </main>
+
+    <!-- Bottom Zero-Scroll Slide Control Bar -->
+    <div class="shrink-0 bg-dark-surface text-dark-on-surface border-t border-dark-outline-variant z-30">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg md:px-gutter-xl h-12 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm font-mono-label text-[11px] uppercase tracking-widest">
+          <span id="main-deck-counter" class="text-dark-primary tabular-nums">01 / 05</span>
+          <span class="text-dark-outline-variant">/</span>
+          <span id="main-deck-label" class="text-dark-on-surface-variant">HERO</span>
+        </div>
+
+        <div class="flex items-center gap-2" role="tablist" aria-label="Pilih slide utama">
+          <button type="button" data-main-slide-to="0" aria-label="Slide 1 Hero" aria-selected="true" class="main-deck-dot h-1.5 w-6 bg-dark-primary transition-all duration-300"></button>
+          <button type="button" data-main-slide-to="1" aria-label="Slide 2 Proyek" aria-selected="false" class="main-deck-dot h-1.5 w-2.5 bg-dark-outline-variant hover:bg-dark-on-surface-variant transition-all duration-300"></button>
+          <button type="button" data-main-slide-to="2" aria-label="Slide 3 Linimasa" aria-selected="false" class="main-deck-dot h-1.5 w-2.5 bg-dark-outline-variant hover:bg-dark-on-surface-variant transition-all duration-300"></button>
+          <button type="button" data-main-slide-to="3" aria-label="Slide 4 Keahlian" aria-selected="false" class="main-deck-dot h-1.5 w-2.5 bg-dark-outline-variant hover:bg-dark-on-surface-variant transition-all duration-300"></button>
+          <button type="button" data-main-slide-to="4" aria-label="Slide 5 Kontak" aria-selected="false" class="main-deck-dot h-1.5 w-2.5 bg-dark-outline-variant hover:bg-dark-on-surface-variant transition-all duration-300"></button>
+        </div>
+
+        <div class="flex items-center gap-gutter-xs">
+          <button id="main-deck-prev" type="button" aria-label="Slide sebelumnya" class="inline-flex items-center justify-center w-8 h-8 bg-dark-surface-container-low text-dark-on-surface border border-dark-outline-variant hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          </button>
+          <button id="main-deck-next" type="button" aria-label="Slide berikutnya" class="inline-flex items-center justify-center w-8 h-8 bg-dark-surface-container-low text-dark-on-surface border border-dark-outline-variant hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Detail Modal -->
+  <dialog id="project-detail-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="detail-modal-title" class="w-full max-w-xl bg-dark-surface text-dark-on-surface border border-dark-outline-variant p-0">
+    <header class="flex items-start justify-between gap-gutter-md p-gutter-lg border-b border-dark-outline-variant">
+      <div class="flex flex-col gap-gutter-xs">
+        <p id="detail-modal-category" class="font-mono-label text-label-sm uppercase text-dark-primary"></p>
+        <h2 id="detail-modal-title" data-design-text-token="title-lg" class="font-headline text-headline-md uppercase text-dark-on-surface"></h2>
+      </div>
+      <button id="close-detail-modal" type="button" aria-label="Tutup detail proyek" class="inline-flex items-center justify-center w-9 h-9 bg-dark-surface-container-low text-dark-on-surface border border-dark-outline-variant hover:border-dark-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div class="p-gutter-lg flex flex-col gap-gutter-md">
+      <p id="detail-modal-desc" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty"></p>
+      <div id="detail-modal-stack" class="flex flex-wrap gap-gutter-xs"></div>
+      <div class="bg-dark-surface-container-lowest p-gutter-sm border border-dark-outline-variant">
+        <p class="font-mono-label text-label-sm text-dark-on-surface-variant break-all" id="detail-modal-url-text"></p>
+      </div>
+    </div>
+
+    <footer class="flex items-center justify-end gap-gutter-sm p-gutter-lg border-t border-dark-outline-variant bg-dark-surface-container-low">
+      <button id="cancel-detail-modal" type="button" class="px-gutter-lg py-gutter-sm border border-dark-outline-variant bg-dark-surface text-dark-on-surface font-label text-label-lg uppercase hover:border-dark-primary">
+        <span data-design-text-token="label-lg">Tutup</span>
+      </button>
+      <a id="detail-modal-link" href="#" target="_blank" rel="noopener noreferrer" class="chamfer-btn inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm bg-dark-primary text-dark-on-primary font-label text-label-lg uppercase hover:bg-dark-primary-container">
+        <span data-design-text-token="label-lg">Buka Aplikasi</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+      </a>
+    </footer>
+  </dialog>
+
+  <!-- CV PDF Viewer Modal -->
+  <dialog id="cv-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="cv-modal-title" class="w-full max-w-4xl bg-dark-surface text-dark-on-surface border border-dark-outline-variant p-0">
+    <header class="flex flex-wrap items-center justify-between gap-gutter-md p-gutter-lg border-b border-dark-outline-variant">
+      <div class="flex flex-col gap-gutter-xs">
+        <p class="font-mono-label text-label-sm uppercase text-dark-primary">Curriculum Vitae — PDF Document</p>
+        <h2 id="cv-modal-title" data-design-text-token="title-lg" class="font-headline text-headline-md uppercase text-dark-on-surface">Dhafin Wahyu Wicaksono — CV</h2>
+      </div>
+      <div class="flex items-center gap-gutter-sm">
+        <a href="./cv.pdf" target="_blank" rel="noopener noreferrer" class="chamfer-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-dark-primary text-dark-on-primary font-label text-label-sm uppercase hover:bg-dark-primary-container">
+          <span>Buka PDF Asli</span>
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+        </a>
+        <button id="close-cv-modal" type="button" aria-label="Tutup tampilan CV" class="inline-flex items-center justify-center w-9 h-9 bg-dark-surface-container-low text-dark-on-surface border border-dark-outline-variant hover:border-dark-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="p-gutter-lg bg-dark-surface-container-lowest flex flex-col gap-gutter-lg">
+      <figure class="border border-dark-outline-variant overflow-hidden bg-dark-surface">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1XQVYsNKp3WV4268EEQRpONSj4EJhRMQ3dFrwbVaXgDmK-biqHuGgGz7x1kVxmVleSOfc4MeUgrYENXRPhGesUWjkzaQr8hCW5tSHUeKkYmgloBCfh8ApQPTHfDfn7cbve1lwdqApc4JMW9jMDjvOiqhD-_06OPRgOao5JYP52c0DW01AFOVkXxlmD2aMe6e5e2xXeS-Ga8pgVztMTkXe34SOjGgFHJwxz6ERiT50vtTP" alt="Dhafin Wahyu CV — Halaman 1" class="w-full h-auto block">
+      </figure>
+      <figure class="border border-dark-outline-variant overflow-hidden bg-dark-surface">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrANkGApAsV7C9gTIIyquFq8uMm2lfzA1dLuxnTmgVSaBiyEkj1fsCq8iXbmyeRgt66ULnF8feO3nlR6tpYAHmhw4IyemunWCj08cpk1J000XiwN1sv8F-Ue4Qz4KIjBoLp15FS1gd9J_FaiqWJd6z7kLFg8B3REpf8BsdPyhNWa3jxBlkiyw-WONwFZP78lqL2Np8EOz6gK_SzX2cmPPXTOGuMaTYNAPTjq1RWcTPVGthE" alt="Dhafin Wahyu CV — Halaman 2" class="w-full h-auto block">
+      </figure>
+    </div>
+  </dialog>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog id="mobile-nav-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="mobile-nav-title" class="w-72 min-h-[1024px] ml-auto mr-0 my-0 bg-dark-surface text-dark-on-surface border-l border-dark-outline-variant p-gutter-lg" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <header class="flex items-center justify-between pb-gutter-md border-b border-dark-outline-variant">
+      <h2 id="mobile-nav-title" data-design-text-token="title-lg" class="font-headline text-headline-md uppercase text-dark-on-surface">Navigasi</h2>
+      <button id="close-mobile-nav" type="button" aria-label="Tutup navigasi" class="inline-flex items-center justify-center w-9 h-9 bg-dark-surface-container-low text-dark-on-surface border border-dark-outline-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="flex flex-col gap-gutter-md pt-gutter-lg">
+      <a href="#proyek" class="mobile-nav-link font-label text-label-lg uppercase text-dark-on-surface hover:text-dark-primary">Proyek</a>
+      <a href="#linimasa" class="mobile-nav-link font-label text-label-lg uppercase text-dark-on-surface hover:text-dark-primary">Linimasa</a>
+      <a href="#profil" class="mobile-nav-link font-label text-label-lg uppercase text-dark-on-surface hover:text-dark-primary">Profil &amp; CV</a>
+      <a href="#kontak" class="mobile-nav-link font-label text-label-lg uppercase text-dark-on-surface hover:text-dark-primary">Kontak</a>
+      <div class="pt-gutter-sm border-t border-dark-outline-variant flex flex-col gap-gutter-xs">
+        <span class="font-mono-label text-[11px] uppercase tracking-wider text-dark-on-surface-variant">Mode Tampilan</span>
+        <div class="grid grid-cols-2 gap-gutter-xs" role="group" aria-label="Pilih mode tampilan mobile">
+          <button type="button" data-set-theme="light" aria-pressed="true" class="theme-btn px-2 py-1.5 border border-dark-outline-variant font-mono-label text-[11px] uppercase bg-dark-primary text-dark-on-primary">LIGHT</button>
+          <button type="button" data-set-theme="dark" aria-pressed="false" class="theme-btn px-2 py-1.5 border border-dark-outline-variant font-mono-label text-[11px] uppercase text-dark-on-surface-variant">DARK</button>
+          <button type="button" data-set-theme="cyber" aria-pressed="false" class="theme-btn px-2 py-1.5 border border-dark-outline-variant font-mono-label text-[11px] uppercase text-dark-on-surface-variant">CYBER</button>
+          <button type="button" data-set-theme="amber" aria-pressed="false" class="theme-btn px-2 py-1.5 border border-dark-outline-variant font-mono-label text-[11px] uppercase text-dark-on-surface-variant">AMBER</button>
+        </div>
+      </div>
+      <a href="https://wa.me/6285811237820" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-gutter-xs font-label text-label-sm uppercase text-dark-primary pt-gutter-sm border-t border-dark-outline-variant">
+        <span>WhatsApp (085811237820)</span>
+        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+      </a>
+      <a href="https://github.com/dhafinwahyuw" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-gutter-xs font-label text-label-sm uppercase text-dark-primary">
+        <span>GitHub (dhafinwahyuw)</span>
+        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+      </a>
+      <a href="https://www.linkedin.com/in/dhafin-wiicaksono/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-gutter-xs font-label text-label-sm uppercase text-dark-primary">
+        <span>LinkedIn</span>
+        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+      </a>
+    </nav>
+  </dialog>
+
+  <!-- Lenis Smooth Scroll & GSAP + ScrollTrigger -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <script>
+    (function () {
+      var baseProjects = {
+        'sainspedia': {
+          id: 'sainspedia',
+          title: 'SAINSPEDIA',
+          category: 'Web Engineering',
+          url: 'https://sainspedia-project.vercel.app/',
+          stack: ['Web App', 'Frontend', 'Vercel'],
+          description: 'Platform ensiklopedia sains digital dengan struktur materi interaktif, pencarian cepat, dan tata letak baca yang fokus pada keterbacaan.'
+        },
+        'reto-dfa': {
+          id: 'reto-dfa',
+          title: 'REGEX TO DFA (RETO)',
+          category: 'Automata & Theory',
+          url: 'https://reto-dfa-dhafinwahyu.vercel.app/dhafinwahyuAppRetoDFa',
+          stack: ['Formal Language', 'Graph Logic', 'Vercel'],
+          description: 'Aplikasi konversi Regular Expression ke Deterministic Finite Automaton (DFA) lengkap dengan visualisasi transisi state dan simulasi string.'
+        },
+        'web-perf': {
+          id: 'web-perf',
+          title: 'WEB PERFORMANCE TESTER',
+          category: 'Web Engineering',
+          url: 'https://web-perf-tester-nvedekjkjggqz8r8ous53i.streamlit.app/w',
+          stack: ['Python', 'Streamlit', 'Diagnostics'],
+          description: 'Alat benchmarking performa web berbasis Python & Streamlit untuk menguji waktu respons, latensi jaringan, dan metrik beban halaman.'
+        },
+        'xray-lung': {
+          id: 'xray-lung',
+          title: 'DETEKSI PARU-PARU X-RAY',
+          category: 'AI & Computer Vision',
+          url: 'https://xrayappdhafindeteksiparuparu.streamlit.app/',
+          stack: ['Deep Learning', 'Python', 'Streamlit'],
+          description: 'Aplikasi klasifikasi citra radiografi dada berbasis Deep Learning untuk membantu skrining dan deteksi kondisi paru-paru secara interaktif.'
+        },
+        'lumea': {
+        id: 'lumea',
+        title: 'LUMÉA',
+        category: 'Web Engineering',
+        url: 'https://adistyasavira.github.io/lumea/',
+        stack: ['Color Science', 'Web App', 'UI/UX'],
+        description: 'Web personal color analysis dan harmonic styling berbasis ruang warna CIELAB (L*a*b*) dan 12 sub-season, lengkap dengan digital drape, Digital Color Passport, serta pengecekan warna ΔE2000.'
+      }
+      };
+
+      var filterButtons = document.querySelectorAll('.filter-chip');
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var selected = btn.getAttribute('data-filter');
+          filterButtons.forEach(function (b) {
+            var isSelected = b === btn;
+            b.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+            b.className = isSelected
+              ? 'filter-chip inline-flex items-center px-gutter-md py-gutter-xs bg-dark-primary text-dark-on-primary font-label text-label-sm uppercase tracking-wider transition-colors duration-state-change'
+              : 'filter-chip inline-flex items-center px-gutter-md py-gutter-xs bg-dark-surface-container-low text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm uppercase tracking-wider transition-colors duration-state-change hover:border-dark-primary hover:text-dark-primary';
+          });
+          var visibleCards = [];
+          document.querySelectorAll('.project-card').forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            if (selected === 'all' || cat === selected) {
+              card.classList.remove('hidden');
+              visibleCards.push(card);
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+          if (visibleCards.length && !navigator.webdriver && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) && typeof gsap !== 'undefined') {
+            gsap.fromTo(visibleCards,
+              { y: 14, opacity: 0 },
+              { y: 0, opacity: 1, duration: 0.42, stagger: 0.05, ease: 'power3.out', clearProps: 'transform,opacity' }
+            );
+          }
+        });
+      });
+
+      var detailModal = document.getElementById('project-detail-modal');
+      var closeDetailBtn = document.getElementById('close-detail-modal');
+      var cancelDetailBtn = document.getElementById('cancel-detail-modal');
+
+      document.addEventListener('click', function (e) {
+        var btn = e.target.closest('.open-detail-btn');
+        if (!btn || !detailModal) return;
+        var proj = baseProjects[btn.getAttribute('data-id')];
+        if (!proj) return;
+        var card = btn.closest('.project-card, article');
+        var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (card && !reduced && !navigator.webdriver && typeof gsap !== 'undefined') {
+          gsap.fromTo(card, { scale: 0.988 }, { scale: 1, duration: 0.35, ease: 'back.out(2)', clearProps: 'transform' });
+        }
+        document.getElementById('detail-modal-category').textContent = proj.category;
+        document.getElementById('detail-modal-title').textContent = proj.title;
+        document.getElementById('detail-modal-desc').textContent = proj.description;
+        document.getElementById('detail-modal-url-text').textContent = proj.url;
+        document.getElementById('detail-modal-link').setAttribute('href', proj.url);
+        document.getElementById('detail-modal-stack').innerHTML = proj.stack.map(function (item) {
+          return '<span class="px-gutter-sm py-gutter-xs bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface-variant font-mono-label text-label-sm uppercase">' + item + '</span>';
+        }).join('');
+        detailModal.showModal();
+        if (!reduced && !navigator.webdriver && typeof gsap !== 'undefined') {
+          gsap.fromTo(
+            detailModal.querySelectorAll('#detail-modal-category, #detail-modal-title, #detail-modal-desc, #detail-modal-stack > span'),
+            { y: 12, opacity: 0 },
+            { y: 0, opacity: 1, duration: 0.42, stagger: 0.045, delay: 0.08, ease: 'power3.out', clearProps: 'transform,opacity' }
+          );
+        }
+      });
+
+      if (closeDetailBtn) closeDetailBtn.addEventListener('click', function () { detailModal.close(); });
+      if (cancelDetailBtn) cancelDetailBtn.addEventListener('click', function () { detailModal.close(); });
+
+      var mobileDrawer = document.getElementById('mobile-nav-drawer');
+      var openMobileNav = document.getElementById('open-mobile-nav');
+      var closeMobileNav = document.getElementById('close-mobile-nav');
+      if (openMobileNav && mobileDrawer) {
+        openMobileNav.addEventListener('click', function () { mobileDrawer.showModal(); });
+      }
+      if (closeMobileNav && mobileDrawer) {
+        closeMobileNav.addEventListener('click', function () { mobileDrawer.close(); });
+      }
+      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (mobileDrawer && mobileDrawer.open) mobileDrawer.close();
+        });
+      });
+
+      var cvModal = document.getElementById('cv-modal');
+      var closeCvModal = document.getElementById('close-cv-modal');
+      document.querySelectorAll('.open-cv-modal-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (cvModal) cvModal.showModal();
+        });
+      });
+      if (closeCvModal && cvModal) {
+        closeCvModal.addEventListener('click', function () { cvModal.close(); });
+        cvModal.addEventListener('click', function (e) {
+          if (e.target === cvModal) cvModal.close();
+        });
+      }
+
+      // Theme Mode Switcher (LIGHT, DARK, CYBER, AMBER)
+      var THEME_KEY = 'dhafin_portfolio_theme_v1';
+      var THEMES = ['light', 'dark', 'cyber', 'amber'];
+      var currentTheme = 'light';
+      try {
+        var savedTheme = localStorage.getItem(THEME_KEY);
+        if (savedTheme && THEMES.indexOf(savedTheme) !== -1) currentTheme = savedTheme;
+      } catch (e) {}
+
+      function applyTheme(mode) {
+        currentTheme = THEMES.indexOf(mode) !== -1 ? mode : 'light';
+        document.documentElement.setAttribute('data-theme', currentTheme);
+        try { localStorage.setItem(THEME_KEY, currentTheme); } catch (e) {}
+
+        document.querySelectorAll('.theme-btn').forEach(function (btn) {
+          var active = btn.getAttribute('data-set-theme') === currentTheme;
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+          if (btn.closest('#mobile-nav-drawer')) {
+            btn.className = active
+              ? 'theme-btn px-2 py-1.5 border border-dark-primary font-mono-label text-[11px] uppercase bg-dark-primary text-dark-on-primary'
+              : 'theme-btn px-2 py-1.5 border border-dark-outline-variant font-mono-label text-[11px] uppercase text-dark-on-surface-variant';
+          } else {
+            btn.className = active
+              ? 'theme-btn px-2 py-1 font-mono-label text-[11px] uppercase tracking-wider bg-light-primary text-accent-cyan transition-colors duration-state-change'
+              : 'theme-btn px-2 py-1 font-mono-label text-[11px] uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+          }
+        });
+      }
+
+      applyTheme(currentTheme);
+
+      document.querySelectorAll('[data-set-theme]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyTheme(btn.getAttribute('data-set-theme'));
+        });
+      });
+
+      var cycleThemeMobile = document.getElementById('cycle-theme-mobile');
+      if (cycleThemeMobile) {
+        cycleThemeMobile.addEventListener('click', function () {
+          var nextIdx = (THEMES.indexOf(currentTheme) + 1) % THEMES.length;
+          applyTheme(THEMES[nextIdx]);
+        });
+      }
+
+      // Lumora-style Page Loader (auto-skipped in headless capture)
+      var pLoader = document.getElementById('portfolio-loader');
+      var pLoaderFill = document.getElementById('portfolio-loader-fill');
+      var pLoaderCount = document.getElementById('portfolio-loader-count');
+      if (pLoader && (navigator.webdriver || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches))) {
+        if (pLoader.parentNode) pLoader.parentNode.removeChild(pLoader);
+      } else if (pLoader) {
+        var fillMs = 600;
+        var t0 = performance.now();
+        function easeCubic(t) { return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+        function tickP(now) {
+          var t = Math.min(1, (now - t0) / fillMs);
+          var pct = Math.round(easeCubic(t) * 100);
+          if (pLoaderFill) pLoaderFill.style.width = pct + '%';
+          if (pLoaderCount) pLoaderCount.textContent = String(pct).padStart(3, '0');
+          if (t < 1) {
+            requestAnimationFrame(tickP);
+          } else {
+            pLoader.classList.add('is-exiting');
+            setTimeout(function () {
+              if (pLoader.parentNode) pLoader.parentNode.removeChild(pLoader);
+            }, 650);
+          }
+        }
+        requestAnimationFrame(tickP);
+      }
+
+      // Zero-Scroll Main Slide Deck Controller
+      var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var mainDeckTrack = document.getElementById('main-deck-track');
+      var mainDeckViewport = document.getElementById('main-deck-viewport');
+      var mainSlides = document.querySelectorAll('.main-slide');
+      var mainDeckDots = document.querySelectorAll('[data-main-slide-to]');
+      var mainDeckCounter = document.getElementById('main-deck-counter');
+      var mainDeckLabel = document.getElementById('main-deck-label');
+      var mainDeckPrev = document.getElementById('main-deck-prev');
+      var mainDeckNext = document.getElementById('main-deck-next');
+      var progressBar = document.getElementById('scroll-progress-bar');
+      var slideIds = ['top', 'proyek', 'linimasa', 'profil', 'kontak'];
+      var slideNames = ['HERO', 'PROYEK', 'LINIMASA', 'KEAHLIAN', 'KONTAK'];
+      var slideDots = document.querySelectorAll('[data-slide-target]');
+      var mainNavLinks = document.querySelectorAll('.main-nav-link');
+      var totalMainSlides = mainSlides.length || 5;
+      var currentMainSlide = 0;
+
+      var sweepVeil = document.createElement('div');
+      sweepVeil.className = 'slide-sweep-veil';
+      sweepVeil.setAttribute('aria-hidden', 'true');
+      var hudToast = document.createElement('div');
+      hudToast.className = 'slide-hud-toast';
+      hudToast.setAttribute('aria-hidden', 'true');
+      if (!prefersReduced && !navigator.webdriver) {
+        document.body.appendChild(sweepVeil);
+        document.body.appendChild(hudToast);
+      }
+
+      function triggerSweepVeil(idx) {
+        if (prefersReduced || navigator.webdriver) return;
+        if (sweepVeil.parentNode) {
+          sweepVeil.classList.remove('is-sweeping');
+          void sweepVeil.offsetWidth;
+          sweepVeil.classList.add('is-sweeping');
+        }
+        if (hudToast.parentNode) {
+          hudToast.textContent = String(idx + 1).padStart(2, '0') + ' // ' + (slideNames[idx] || 'SLIDE');
+          hudToast.classList.remove('is-showing');
+          void hudToast.offsetWidth;
+          hudToast.classList.add('is-showing');
+        }
+      }
+
+      function animateSlideEntrance(slide, idx) {
+        slide.classList.remove('is-entering');
+        void slide.offsetWidth;
+        slide.classList.add('is-entering');
+
+        if (prefersReduced || navigator.webdriver || typeof gsap === 'undefined') return;
+
+        if (idx === 0) {
+          gsap.fromTo(slide.querySelectorAll('.lg\\:col-span-5 > *, ul li'),
+            { x: -24, opacity: 0 },
+            { x: 0, opacity: 1, duration: 0.55, stagger: 0.05, delay: 0.08, ease: 'power3.out', clearProps: 'transform,opacity' }
+          );
+          gsap.fromTo(slide.querySelector('figure'),
+            { scale: 0.92, y: 20, opacity: 0 },
+            { scale: 1, y: 0, opacity: 1, duration: 0.65, delay: 0.12, ease: 'power3.out', clearProps: 'transform,opacity' }
+          );
+          gsap.fromTo(slide.querySelectorAll('.lg\\:col-span-3 > div'),
+            { x: 24, opacity: 0 },
+            { x: 0, opacity: 1, duration: 0.55, stagger: 0.09, delay: 0.16, ease: 'power3.out', clearProps: 'transform,opacity' }
+          );
+        } else if (idx === 1) {
+          gsap.fromTo(slide.querySelectorAll('h2, #featured-showcase'),
+            { y: 26, scale: 0.97, opacity: 0 },
+            { y: 0, scale: 1, opacity: 1, duration: 0.58, stagger: 0.08, delay: 0.1, ease: 'power3.out', clearProps: 'transform,opacity' }
+          );
+          gsap.fromTo(slide.querySelectorAll('.filter-chip'),
+            { y: 14, opacity: 0 },
+            { y: 0, opacity: 1, duration: 0.42, stagger: 0.045, delay: 0.2, ease: 'power3.out', clearProps: 'transform,opacity' }
+          );
+          gsap.fromTo(slide.querySelectorAll('.project-card:not(.hidden)'),
+            { y: 28, opacity: 0 },
+            { y: 0, opacity: 1, duration: 0.58, stagger: 0.075, delay: 0.24, ease: 'power3.out', clearProps: 'transform,opacity' }
+          );
+        } else if (idx === 2) {
+          gsap.fromTo(slide.querySelectorAll('h2, a'),
+            { y: 20, opacity: 0 },
+            { y: 0, opacity: 1, duration: 0.5, stagger: 0.06, delay: 0.08, ease: 'power3.out', clearProps: 'transform,opacity' }
+          );
+          slide.querySelectorAll('.chamfer-plate').forEach(function (plate, pIdx) {
+            var fromX = pIdx % 2 === 0 ? -32 : 32;
+            gsap.fromTo(plate,
+              { x: fromX, y: 16, opacity: 0 },
+              { x: 0, y: 0, opacity: 1, duration: 0.62, delay: 0.14 + (pIdx * 0.075), ease: 'power3.out', clearProps: 'transform,opacity' }
+            );
+          });
+        } else if (idx === 3) {
+          gsap.fromTo(slide.querySelectorAll('h2, p, .open-cv-modal-btn, a'),
+            { y: 20, opacity: 0 },
+            { y: 0, opacity: 1, duration: 0.52, stagger: 0.05, delay: 0.08, ease: 'power3.out', clearProps: 'transform,opacity' }
+          );
+          gsap.fromTo(slide.querySelectorAll('.lg\\:grid-cols-5 > div'),
+            { y: 26, scale: 0.93, opacity: 0 },
+            { y: 0, scale: 1, opacity: 1, duration: 0.55, stagger: 0.065, delay: 0.18, ease: 'back.out(1.3)', clearProps: 'transform,opacity' }
+          );
+        } else if (idx === 4) {
+          gsap.fromTo(slide.querySelectorAll('.lg\\:col-span-5 > *'),
+            { x: -24, opacity: 0 },
+            { x: 0, opacity: 1, duration: 0.52, stagger: 0.055, delay: 0.08, ease: 'power3.out', clearProps: 'transform,opacity' }
+          );
+          gsap.fromTo(slide.querySelectorAll('.lg\\:col-span-7, footer'),
+            { y: 28, opacity: 0 },
+            { y: 0, opacity: 1, duration: 0.58, stagger: 0.1, delay: 0.15, ease: 'power3.out', clearProps: 'transform,opacity' }
+          );
+        }
+      }
+
+      function goToMainSlide(idx) {
+        currentMainSlide = (idx + totalMainSlides) % totalMainSlides;
+        triggerSweepVeil(currentMainSlide);
+        if (mainDeckTrack) {
+          mainDeckTrack.style.transform = 'translate3d(-' + (currentMainSlide * 100) + '%, 0, 0)';
+        }
+        mainSlides.forEach(function (slide, i) {
+          var active = i === currentMainSlide;
+          slide.classList.toggle('is-active', active);
+          if (active) {
+            slide.scrollTop = 0;
+            animateSlideEntrance(slide, currentMainSlide);
+          }
+        });
+
+        var activeId = slideIds[currentMainSlide] || 'top';
+        if (progressBar) {
+          progressBar.style.width = (((currentMainSlide + 1) / totalMainSlides) * 100) + '%';
+        }
+        slideDots.forEach(function (dot) {
+          dot.classList.toggle('is-active', dot.getAttribute('data-slide-target') === activeId);
+        });
+        mainNavLinks.forEach(function (link) {
+          var targetSlide = Number(link.getAttribute('data-nav-slide'));
+          var isMatch = targetSlide === currentMainSlide;
+          link.classList.toggle('is-nav-active', isMatch);
+          link.classList.toggle('text-accent-cyan', isMatch);
+          link.classList.toggle('text-light-on-surface', !isMatch);
+        });
+        mainDeckDots.forEach(function (dot) {
+          var active = Number(dot.getAttribute('data-main-slide-to')) === currentMainSlide;
+          dot.setAttribute('aria-selected', active ? 'true' : 'false');
+          dot.className = active
+            ? 'main-deck-dot h-1.5 w-6 bg-dark-primary transition-all duration-300'
+            : 'main-deck-dot h-1.5 w-2.5 bg-dark-outline-variant hover:bg-dark-on-surface-variant transition-all duration-300';
+        });
+        if (mainDeckCounter) {
+          mainDeckCounter.textContent = String(currentMainSlide + 1).padStart(2, '0') + ' / ' + String(totalMainSlides).padStart(2, '0');
+        }
+        if (mainDeckLabel) {
+          mainDeckLabel.textContent = slideNames[currentMainSlide] || 'HERO';
+        }
+      }
+
+      var hashToSlide = {
+        '#top': 0,
+        '#proyek': 1,
+        '#linimasa': 2,
+        '#profil': 3,
+        '#keahlian': 3,
+        '#kontak': 4
+      };
+
+      document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+        anchor.addEventListener('click', function (e) {
+          var href = anchor.getAttribute('href');
+          if (!href || href === '#') return;
+          if (hashToSlide[href] !== undefined) {
+            e.preventDefault();
+            if (!prefersReduced && !navigator.webdriver && typeof gsap !== 'undefined') {
+              gsap.fromTo(anchor, { scale: 0.93 }, { scale: 1, duration: 0.3, ease: 'back.out(2)', clearProps: 'transform' });
+            }
+            goToMainSlide(hashToSlide[href]);
+            if (mobileDrawer && mobileDrawer.open) mobileDrawer.close();
+          }
+        });
+      });
+
+      mainDeckDots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          goToMainSlide(Number(dot.getAttribute('data-main-slide-to') || 0));
+        });
+      });
+
+      if (mainDeckPrev) mainDeckPrev.addEventListener('click', function () { goToMainSlide(currentMainSlide - 1); });
+      if (mainDeckNext) mainDeckNext.addEventListener('click', function () { goToMainSlide(currentMainSlide + 1); });
+
+      window.addEventListener('keydown', function (e) {
+        if (document.querySelector('dialog[open]')) return;
+        var tag = document.activeElement ? document.activeElement.tagName : '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+        if (e.key === 'ArrowRight') goToMainSlide(currentMainSlide + 1);
+        else if (e.key === 'ArrowLeft') goToMainSlide(currentMainSlide - 1);
+      });
+
+      if (mainDeckViewport) {
+        var deckStartX = null;
+        mainDeckViewport.addEventListener('pointerdown', function (e) {
+          if (e.target.closest('a, button, input, select, textarea, #featured-slider-viewport')) return;
+          deckStartX = e.clientX;
+        });
+        window.addEventListener('pointerup', function (e) {
+          if (deckStartX === null) return;
+          var dx = e.clientX - deckStartX;
+          deckStartX = null;
+          if (Math.abs(dx) > 65) {
+            goToMainSlide(dx < 0 ? currentMainSlide + 1 : currentMainSlide - 1);
+          }
+        });
+      }
+
+      if (window.location.hash && hashToSlide[window.location.hash] !== undefined) {
+        goToMainSlide(hashToSlide[window.location.hash]);
+      } else if (progressBar) {
+        progressBar.style.width = '20%';
+      }
+
+      if (!prefersReduced && !navigator.webdriver && typeof gsap !== 'undefined') {
+        document.querySelectorAll('.gsap-word-reveal').forEach(function (el, idx) {
+          var words = el.textContent.trim().split(/\s+/);
+          el.innerHTML = words.map(function (w) {
+            return '<span class="inline-block overflow-hidden align-bottom mr-[0.22em] pb-[0.14em] -mb-[0.14em]"><span class="word-inner inline-block">' + w + '</span></span>';
+          }).join('');
+          if (idx === 0) {
+            gsap.fromTo(el.querySelectorAll('.word-inner'),
+              { yPercent: 105, opacity: 0 },
+              { yPercent: 0, opacity: 1, duration: 0.65, stagger: 0.055, ease: 'power3.out' }
+            );
+          }
+        });
+      }
+
+      // Featured Projects Smooth Horizontal Slider
+      var sliderTrack = document.getElementById('featured-slider-track');
+      var sliderViewport = document.getElementById('featured-slider-viewport');
+      var sliderPrev = document.getElementById('slider-prev');
+      var sliderNext = document.getElementById('slider-next');
+      var sliderCounter = document.getElementById('slider-counter');
+      var sliderDots = document.querySelectorAll('.slider-dot');
+      var sliderSlides = sliderTrack ? sliderTrack.querySelectorAll(':scope > article') : [];
+      var totalSlides = sliderDots.length || 4;
+      var currentSlide = 0;
+
+      function goToSlide(idx) {
+        currentSlide = (idx + totalSlides) % totalSlides;
+        if (sliderTrack) {
+          sliderTrack.style.transform = 'translate3d(-' + (currentSlide * 100) + '%, 0, 0)';
+        }
+        sliderSlides.forEach(function (slide, i) {
+          var isActive = i === currentSlide;
+          slide.classList.toggle('is-slide-active', isActive);
+          if (isActive && !prefersReduced && !navigator.webdriver && typeof gsap !== 'undefined') {
+            var animItems = slide.querySelectorAll('h3, p, svg, .flex-wrap');
+            gsap.fromTo(animItems,
+              { y: 12, opacity: 0.45 },
+              { y: 0, opacity: 1, duration: 0.48, stagger: 0.04, ease: 'power3.out', clearProps: 'transform,opacity' }
+            );
+          }
+        });
+        if (sliderCounter) {
+          sliderCounter.textContent = String(currentSlide + 1).padStart(2, '0') + ' / ' + String(totalSlides).padStart(2, '0');
+        }
+        sliderDots.forEach(function (dot, i) {
+          var active = i === currentSlide;
+          dot.setAttribute('aria-selected', active ? 'true' : 'false');
+          dot.className = active
+            ? 'slider-dot h-1.5 w-6 bg-dark-primary transition-all duration-300'
+            : 'slider-dot h-1.5 w-2.5 bg-dark-outline-variant hover:bg-dark-on-surface-variant transition-all duration-300';
+        });
+      }
+
+      if (sliderPrev) sliderPrev.addEventListener('click', function () { goToSlide(currentSlide - 1); });
+      if (sliderNext) sliderNext.addEventListener('click', function () { goToSlide(currentSlide + 1); });
+      sliderDots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          goToSlide(Number(dot.getAttribute('data-slide-idx') || 0));
+        });
+      });
+
+      if (sliderViewport && sliderTrack) {
+        var dragStartX = null;
+        sliderViewport.addEventListener('pointerdown', function (e) {
+          if (e.target.closest('a, button')) return;
+          dragStartX = e.clientX;
+        });
+        window.addEventListener('pointerup', function (e) {
+          if (dragStartX === null) return;
+          var dx = e.clientX - dragStartX;
+          dragStartX = null;
+          if (Math.abs(dx) > 45) {
+            goToSlide(dx < 0 ? currentSlide + 1 : currentSlide - 1);
+          }
+        });
+      }
+
+      // Interactive Tap / Click Ripple & Soft Ring Pulse
+      if (!prefersReduced) {
+        var tapHost = document.createElement('div');
+        tapHost.className = 'tap-fx-host';
+        tapHost.setAttribute('aria-hidden', 'true');
+        document.body.appendChild(tapHost);
+
+        window.addEventListener('pointerdown', function (e) {
+          if (e.button !== 0 && e.pointerType === 'mouse') return;
+          var x = e.clientX;
+          var y = e.clientY;
+
+          var ripple = document.createElement('span');
+          ripple.className = 'tap-ripple';
+          ripple.style.left = x + 'px';
+          ripple.style.top = y + 'px';
+
+          var ring = document.createElement('span');
+          ring.className = 'tap-ring';
+          ring.style.left = x + 'px';
+          ring.style.top = y + 'px';
+
+          tapHost.appendChild(ripple);
+          tapHost.appendChild(ring);
+
+          setTimeout(function () {
+            if (ripple.parentNode) ripple.parentNode.removeChild(ripple);
+            if (ring.parentNode) ring.parentNode.removeChild(ring);
+          }, 700);
+        }, { passive: true });
+      }
+
+      var waForm = document.getElementById('wa-contact-form');
+      if (waForm) {
+        waForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = document.getElementById('contact-name').value.trim();
+          var topic = document.getElementById('contact-topic').value;
+          var message = document.getElementById('contact-message').value.trim();
+          var text = 'Halo Dhafin, saya ' + name + ' (' + topic + '). ' + message;
+          window.open('https://wa.me/6285811237820?text=' + encodeURIComponent(text), '_blank', 'noopener,noreferrer');
+        });
+      }
+    })();
+</script>
+<script type="module">
+  import { animate, inView, stagger, spring } from "https://cdn.jsdelivr.net/npm/motion@latest/+esm";
+
+  const lerp = (start, end, amt) => start + (end - start) * amt;
+  const clamp = (val, min, max) => Math.min(Math.max(val, min), max);
+
+  // =========================================================================
+  // 0. RAZOR PROGRESS BAR (Tajam di Tepian Atas)
+  // =========================================================================
+  (() => {
+    const bar = document.createElement("div");
+    bar.id = "studio-razor-progress";
+    bar.style.cssText = `
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 100%;
+      transform-origin: 0% 50%;
+      transform: scaleX(0);
+      background: linear-gradient(90deg, #bef264, #38bdf8, #f43f5e);
+      box-shadow: 0 0 14px rgba(190, 242, 100, 0.55);
+      pointer-events: none;
+      z-index: 9998;
+    `;
+    document.body.appendChild(bar);
+
+    const updateProgress = () => {
+      const doc = document.documentElement;
+      const maxScroll = Math.max(doc.scrollHeight - window.innerHeight, 1);
+      const ratio = clamp((window.scrollY || 0) / maxScroll, 0, 1);
+      bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+    };
+
+    window.addEventListener("scroll", updateProgress, { passive: true });
+    updateProgress();
+  })();
+
+  // =========================================================================
+  // 1. LOCK-ON STUDIO CURSOR (Core Reticle + Magnetic Bracket Ring)
+  // =========================================================================
+  (() => {
+    if (window.matchMedia("(pointer: coarse)").matches) return;
+
+    const core = document.createElement("div");
+    const reticle = document.createElement("div");
+
+    core.style.cssText = `
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 8px;
+      height: 8px;
+      margin: -4px 0 0 -4px;
+      border-radius: 9999px;
+      background: #bef264;
+      box-shadow: 0 0 12px rgba(190, 242, 100, 0.85);
+      pointer-events: none;
+      z-index: 10000;
+      will-change: transform;
+    `;
+
+    reticle.style.cssText = `
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 36px;
+      height: 36px;
+      margin: -18px 0 0 -18px;
+      border-radius: 9999px;
+      border: 1.5px solid rgba(56, 189, 248, 0.75);
+      background: rgba(190, 242, 100, 0.04);
+      pointer-events: none;
+      z-index: 9999;
+      will-change: transform;
+      transition: border-color 0.18s ease, background 0.18s ease;
+    `;
+
+    document.body.append(core, reticle);
+
+    let mx = window.innerWidth * 0.5;
+    let my = window.innerHeight * 0.5;
+    let prevX = mx;
+    let prevY = my;
+    let rx = mx;
+    let ry = my;
+    let scale = 1;
+    let targetScale = 1;
+
+    window.addEventListener("pointermove", (e) => {
+      mx = e.clientX;
+      my = e.clientY;
+      const locked = e.target.closest("button, a[href], [role='button'], figure, section > div, input, textarea");
+      if (locked) {
+        targetScale = 1.75;
+        reticle.style.borderColor = "rgba(190, 242, 100, 0.95)";
+        reticle.style.background = "rgba(190, 242, 100, 0.12)";
+      } else {
+        targetScale = 1;
+        reticle.style.borderColor = "rgba(56, 189, 248, 0.75)";
+        reticle.style.background = "rgba(190, 242, 100, 0.04)";
+      }
+    }, { passive: true });
+
+    window.addEventListener("pointerdown", () => {
+      targetScale = 0.65;
+    }, { passive: true });
+
+    window.addEventListener("pointerup", () => {
+      targetScale = 1.45;
+      setTimeout(() => { targetScale = 1; }, 140);
+    }, { passive: true });
+
+    (function cursorLoop() {
+      const vx = mx - prevX;
+      const vy = my - prevY;
+      prevX = mx;
+      prevY = my;
+
+      const speed = Math.hypot(vx, vy);
+      const stretch = clamp(1 + speed * 0.011, 1, 1.35);
+      const angle = Math.atan2(vy, vx) * (180 / Math.PI);
+
+      rx = lerp(rx, mx, 0.18);
+      ry = lerp(ry, my, 0.18);
+      scale = lerp(scale, targetScale, 0.2);
+
+      core.style.transform = `translate3d(${mx.toFixed(1)}px, ${my.toFixed(1)}px, 0)`;
+      reticle.style.transform = `translate3d(${rx.toFixed(1)}px, ${ry.toFixed(1)}px, 0) rotate(${angle.toFixed(1)}deg) scale(${(scale * stretch).toFixed(3)}, ${(scale / Math.sqrt(stretch)).toFixed(3)})`;
+
+      requestAnimationFrame(cursorLoop);
+    })();
+  })();
+
+  // =========================================================================
+  // 2. KINETIC WAVE CANVAS (Fluid Ripples + Harmonic Waves + Click Impulse)
+  // =========================================================================
+  (() => {
+    const canvas = document.createElement("canvas");
+    canvas.id = "studio-kinetic-canvas";
+    canvas.style.cssText = `
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.88;
+    `;
+    document.body.prepend(canvas);
+
+    // Pastikan seluruh elemen utama tetap di atas canvas dan tidak menghalangi klik
+    const rootChildren = [...document.body.children].filter(
+      (el) => el !== canvas && el.id !== "studio-razor-progress"
+    );
+    rootChildren.forEach((el) => {
+      if (getComputedStyle(el).position === "static") {
+        el.style.position = "relative";
+      }
+      if (!el.style.zIndex || el.style.zIndex === "0") {
+        el.style.zIndex = "1";
+      }
+    });
+
+    const ctx = canvas.getContext("2d", { alpha: true });
+    if (!ctx) return;
+
+    let width = 0;
+    let height = 0;
+    let dpr = 1;
+
+    const resize = () => {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      width = window.innerWidth;
+      height = window.innerHeight;
+      canvas.width = Math.floor(width * dpr);
+      canvas.height = Math.floor(height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+    resize();
+    window.addEventListener("resize", resize, { passive: true });
+
+    let pxTarget = width * 0.5;
+    let pyTarget = height * 0.5;
+    let px = pxTarget;
+    let py = pyTarget;
+    let scrollY = window.scrollY || 0;
+    let prevScroll = scrollY;
+    let scrollVel = 0;
+    let energy = 0;
+
+    const waves = [];
+    const shards = [];
+    const accents = ["190, 242, 100", "56, 189, 248", "244, 63, 94"];
+
+    window.addEventListener("pointermove", (e) => {
+      pxTarget = e.clientX;
+      pyTarget = e.clientY;
+    }, { passive: true });
+
+    window.addEventListener("scroll", () => {
+      scrollY = window.scrollY || 0;
+    }, { passive: true });
+
+    window.addEventListener("pointerdown", (e) => {
+      energy = 1;
+
+      for (let i = 0; i < 3; i++) {
+        waves.push({
+          x: e.clientX,
+          y: e.clientY,
+          r: 10 + i * 16,
+          maxR: Math.max(width, height) * (0.28 + i * 0.1),
+          alpha: 0.78 - i * 0.18,
+          rgb: accents[i % accents.length]
+        });
+      }
+
+      for (let s = 0; s < 22; s++) {
+        const ang = (Math.PI * 2 * s) / 22 + (Math.random() - 0.5) * 0.25;
+        const spd = 3.2 + Math.random() * 7.5;
+        shards.push({
+          x: e.clientX,
+          y: e.clientY,
+          vx: Math.cos(ang) * spd,
+          vy: Math.sin(ang) * spd,
+          life: 1,
+          len: 6 + Math.random() * 10,
+          ang,
+          rgb: accents[s % accents.length]
+        });
+      }
+    }, { passive: true });
+
+    // Titik node kinetik yang membentuk jaringan dinamis
+    const nodeCount = 76;
+    const nodes = Array.from({ length: nodeCount }, (_, i) => ({
+      x: Math.random() * 1440,
+      y: Math.random() * 900,
+      vx: (Math.random() - 0.5) * 1.15,
+      vy: (Math.random() - 0.5) * 1.15,
+      r: 1.5 + (i % 3) * 0.9
+    }));
+
+    let tick = 0;
+    const render = () => {
+      tick += 1;
+      px = lerp(px, pxTarget, 0.085);
+      py = lerp(py, pyTarget, 0.085);
+
+      const rawVel = scrollY - prevScroll;
+      prevScroll = scrollY;
+      scrollVel = lerp(scrollVel, clamp(rawVel, -55, 55), 0.12);
+      energy = lerp(energy, 0, 0.048);
+
+      ctx.clearRect(0, 0, width, height);
+
+      // 1. Dynamic Spotlight di Kursor
+      const spotR = 240 + energy * 120;
+      const spot = ctx.createRadialGradient(px, py, 6, px, py, spotR);
+      spot.addColorStop(0, `rgba(190, 242, 100, ${0.18 + energy * 0.18})`);
+      spot.addColorStop(0.5, `rgba(56, 189, 248, ${0.09 + energy * 0.08})`);
+      spot.addColorStop(1, "rgba(56, 189, 248, 0)");
+      ctx.fillStyle = spot;
+      ctx.beginPath();
+      ctx.arc(px, py, spotR, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 2. Tiga Garis Gelombang Harmonik yang Mengalir & Bereaksi ke Kursor/Scroll
+      for (let w = 0; w < 3; w++) {
+        ctx.beginPath();
+        const baseY = height * (0.28 + w * 0.22) + ((scrollY * 0.12) % 60) * (w % 2 === 0 ? 1 : -1);
+        for (let x = 0; x <= width + 24; x += 24) {
+          const distCursor = Math.abs(x - px);
+          const pull = Math.max(0, 1 - distCursor / 260) * ((py - baseY) * 0.18);
+          const y =
+            baseY +
+            pull +
+            Math.sin(x * 0.005 + tick * 0.02 + w * 1.5) * (26 + energy * 16 + Math.abs(scrollVel) * 0.35) +
+            Math.cos(x * 0.0025 - tick * 0.014) * 14;
+          if (x === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+        ctx.strokeStyle = `rgba(${accents[w % accents.length]}, ${0.16 + energy * 0.14})`;
+        ctx.lineWidth = w === 0 ? 1.5 : 1.1;
+        ctx.stroke();
+      }
+
+      // 3. Shockwave Rings saat Klik
+      for (let i = waves.length - 1; i >= 0; i--) {
+        const sw = waves[i];
+        sw.r += 9.5 + energy * 5;
+        sw.alpha *= 0.95;
+
+        ctx.strokeStyle = `rgba(${sw.rgb}, ${sw.alpha})`;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(sw.x, sw.y, sw.r, 0, Math.PI * 2);
+        ctx.stroke();
+
+        if (sw.alpha < 0.02 || sw.r > sw.maxR) {
+          waves.splice(i, 1);
+        }
+      }
+
+      // 4. Kinetic Spark Shards saat Klik
+      for (let i = shards.length - 1; i >= 0; i--) {
+        const sp = shards[i];
+        sp.x += sp.vx;
+        sp.y += sp.vy;
+        sp.vx *= 0.93;
+        sp.vy *= 0.93;
+        sp.life *= 0.9;
+
+        ctx.save();
+        ctx.translate(sp.x, sp.y);
+        ctx.rotate(sp.ang);
+        ctx.strokeStyle = `rgba(${sp.rgb}, ${sp.life})`;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(-sp.len * 0.5, 0);
+        ctx.lineTo(sp.len * 0.5, 0);
+        ctx.stroke();
+        ctx.restore();
+
+        if (sp.life < 0.05) {
+          shards.splice(i, 1);
+        }
+      }
+
+      // 5. Network Nodes & Lines
+      const mult = 1 + energy * 3.6 + Math.abs(scrollVel) * 0.08;
+      nodes.forEach((n, idx) => {
+        n.x += n.vx * mult;
+        n.y += n.vy * mult - scrollVel * 0.18;
+
+        if (n.x < -20) n.x = width + 20;
+        if (n.x > width + 20) n.x = -20;
+        if (n.y < -20) n.y = height + 20;
+        if (n.y > height + 20) n.y = -20;
+
+        const dx = px - n.x;
+        const dy = py - n.y;
+        const dist = Math.hypot(dx, dy);
+        if (dist < 190 && dist > 1) {
+          n.x -= (dx / dist) * (1.5 + energy * 3);
+          n.y -= (dy / dist) * (1.5 + energy * 3);
+        }
+
+        ctx.fillStyle = `rgba(${accents[idx % accents.length]}, ${0.55 + energy * 0.3})`;
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, n.r * (1 + energy * 0.5), 0, Math.PI * 2);
+        ctx.fill();
+
+        for (let j = idx + 1; j < nodes.length; j++) {
+          const m = nodes[j];
+          const d = Math.hypot(n.x - m.x, n.y - m.y);
+          if (d < 115) {
+            ctx.strokeStyle = `rgba(56, 189, 248, ${(1 - d / 115) * (0.2 + energy * 0.2)})`;
+            ctx.lineWidth = 0.85;
+            ctx.beginPath();
+            ctx.moveTo(n.x, n.y);
+            ctx.lineTo(m.x, m.y);
+            ctx.stroke();
+          }
+        }
+      });
+
+      requestAnimationFrame(render);
+    };
+
+    requestAnimationFrame(render);
+  })();
+
+  // =========================================================================
+  // 3. KINETIC ENTRANCE STAGGER
+  // =========================================================================
+  const runEntrance = () => {
+    const targets = document.querySelectorAll(
+      "header, nav a, #main-deck-track h1, #main-deck-track h2, #main-deck-track p, figure, section > div"
+    );
+    if (!targets.length) return;
+
+    animate(
+      targets,
+      { opacity: [0, 1], y: [28, 0], scale: [0.975, 1] },
+      {
+        duration: 0.72,
+        delay: stagger(0.028, { startDelay: 0.04 }),
+        ease: [0.16, 1, 0.3, 1]
+      }
+    );
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", runEntrance);
+  } else {
+    runEntrance();
+  }
+
+  // =========================================================================
+  // 4. 3D TILT + SHEEN PADA FIGURE
+  // =========================================================================
+  const figures = [...document.querySelectorAll("figure")].slice(0, 4);
+  let nx = 0;
+  let ny = 0;
+  const tiltMap = new Map();
+
+  figures.forEach((fig) => {
+    fig.style.transformStyle = "preserve-3d";
+    fig.style.willChange = "transform";
+    tiltMap.set(fig, { rx: 0, ry: 0 });
+  });
+
+  window.addEventListener("pointermove", (e) => {
+    nx = (e.clientX / Math.max(window.innerWidth, 1) - 0.5) * 2;
+    ny = (e.clientY / Math.max(window.innerHeight, 1) - 0.5) * 2;
+  }, { passive: true });
+
+  (function tiltLoop() {
+    figures.forEach((fig) => {
+      const st = tiltMap.get(fig);
+      st.rx = lerp(st.rx, -ny * 7.5, 0.09);
+      st.ry = lerp(st.ry, nx * 8.5, 0.09);
+      fig.style.transform = `perspective(1050px) rotateX(${st.rx.toFixed(2)}deg) rotateY(${st.ry.toFixed(2)}deg)`;
+    });
+    requestAnimationFrame(tiltLoop);
+  })();
+
+  // =========================================================================
+  // 5. TACTILE SNAP + SPRING REBOUND DI SETIAP TOMBOL, LINK, & KARTU
+  // =========================================================================
+  const interactives = document.querySelectorAll("button, a[href], [role='button'], input[type='submit']");
+
+  interactives.forEach((el, idx) => {
+    el.style.willChange = "transform";
+    const tiltAngle = idx % 2 === 0 ? 2.4 : -2.4;
+
+    el.addEventListener("pointermove", (e) => {
+      const rect = el.getBoundingClientRect();
+      const dx = ((e.clientX - rect.left) / Math.max(rect.width, 1) - 0.5) * 12;
+      const dy = ((e.clientY - rect.top) / Math.max(rect.height, 1) - 0.5) * 9;
+      animate(
+        el,
+        { x: dx, y: dy - 3, scale: 1.07 },
+        { duration: 0.13, ease: "easeOut" }
+      );
+    });
+
+    el.addEventListener("pointerenter", () => {
+      animate(
+        el,
+        { y: -3, scale: 1.07, rotate: tiltAngle * 0.6 },
+        { easing: spring({ stiffness: 560, damping: 17 }) }
+      );
+    });
+
+    el.addEventListener("pointerleave", () => {
+      animate(
+        el,
+        { x: 0, y: 0, scale: 1, rotate: 0 },
+        { easing: spring({ stiffness: 360, damping: 22 }) }
+      );
+    });
+
+    el.addEventListener("pointerdown", () => {
+      animate(
+        el,
+        { scale: 0.86, y: 2, rotate: -tiltAngle },
+        { duration: 0.065, ease: "easeOut" }
+      );
+    });
+
+    el.addEventListener("pointerup", () => {
+      animate(
+        el,
+        { scale: [0.86, 1.15, 1.06], y: [2, -6, -2], rotate: [tiltAngle, -tiltAngle * 0.45, 0] },
+        { duration: 0.4, ease: [0.22, 1, 0.36, 1] }
+      );
+    });
+  });
+
+  // Ring flash presisi setiap kali mencet tombol, link, atau kartu
+  document.addEventListener("pointerdown", (e) => {
+    const hit = e.target.closest("button, a[href], [role='button'], [data-card], figure");
+    if (hit) {
+      animate(
+        hit,
+        {
+          boxShadow: [
+            "0 0 0 0 rgba(190, 242, 100, 0.8)",
+            "0 0 0 18px rgba(56, 189, 248, 0)"
+          ]
+        },
+        { duration: 0.48, ease: "easeOut" }
+      );
+    }
+  }, { passive: true });
+
+  // =========================================================================
+  // 6. SECTION REVEAL SAAT MASUK VIEWPORT
+  // =========================================================================
+  inView("section, footer", (el) => {
+    animate(
+      el,
+      { opacity: [0.84, 1], y: [20, 0] },
+      { duration: 0.5, ease: [0.16, 1, 0.3, 1] }
+    );
+  });
+</script>
+  <script type="module">
+  import { animate } from "https://esm.sh/motion";
+
+  const curtain = document.getElementById("page-curtain");
+
+  document.querySelectorAll('a[href^="#"], button[data-transition]').forEach((btn) => {
+    btn.addEventListener("click", async (e) => {
+      const targetSelector = btn.getAttribute("href") || btn.dataset.target;
+      const targetEl = targetSelector ? document.querySelector(targetSelector) : null;
+      if (!targetEl) return;
+
+      e.preventDefault();
+
+      await animate(
+        curtain,
+        { transform: ["translateY(100%)", "translateY(0%)"] },
+        { duration: 0.35, ease: [0.22, 1, 0.36, 1] }
+      ).finished;
+
+      targetEl.scrollIntoView({ behavior: "instant" });
+
+      await animate(
+        curtain,
+        { transform: ["translateY(0%)", "translateY(-100%)"] },
+        { duration: 0.4, ease: [0.22, 1, 0.36, 1] }
+      ).finished;
+
+      curtain.style.transform = "translateY(100%)";
+    });
+  });
+</script>
+<script type="module">
+  // 1. Sticky Stack Recede (Scale 0.9 + Darken 55% saat section berikutnya naik)
+  const pinnedLayers = Array.from(document.querySelectorAll(".stack-layer")).map((layer, i, arr) => ({
+    inner: layer.querySelector(".stack-inner"),
+    shade: layer.querySelector(".stack-shade"),
+    next: arr[i + 1] || null
+  })).filter(item => item.next);
+
+  function updateStickyStack() {
+    const vh = window.innerHeight || 1;
+    const isPhone = window.innerWidth <= 639;
+    const shrink = isPhone ? 0 : 0.1;
+
+    for (const { inner, shade, next } of pinnedLayers) {
+      if (!inner || !shade) continue;
+      const progress = Math.min(1, Math.max(0, 1 - next.getBoundingClientRect().top / vh));
+      inner.style.transform = progress > 0 && shrink > 0 ? `scale(${1 - shrink * progress})` : "";
+      shade.style.opacity = `${0.55 * progress}`;
+      inner.style.visibility = progress >= 1 ? "hidden" : "visible";
+    }
+  }
+  window.addEventListener("scroll", () => requestAnimationFrame(updateStickyStack), { passive: true });
+
+  // 2. Chequered Flag Seam (Transisi kotak-kotak saat di-scroll)
+  const seam = document.querySelector(".chequered-seam");
+  if (seam) {
+    const cols = 24, rows = 3;
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        const cell = document.createElement("span");
+        const isChecker = (r + c) % 2 === 0;
+        cell.dataset.threshold = ((r / rows) * 0.6 + (isChecker ? 0.1 : 0.35) + Math.random() * 0.15).toFixed(2);
+        seam.appendChild(cell);
+      }
+    }
+    window.addEventListener("scroll", () => {
+      const rect = seam.getBoundingClientRect();
+      const p = Math.min(1, Math.max(0, 1 - rect.top / (window.innerHeight * 0.85)));
+      seam.querySelectorAll("span").forEach((cell) => {
+        const active = p < parseFloat(cell.dataset.threshold);
+        cell.style.opacity = active ? "1" : "0";
+        cell.style.transform = active ? "scale(1)" : "scale(0.6)";
+      });
+    }, { passive: true });
+  }
+
+  // 3. Animated Topographic Contour Lines
+  function initContourCanvas(canvasId, strokeColor = "rgba(9, 10, 11, 0.06)") {
+    const canvas = document.getElementById(canvasId);
+    if (!canvas) return;
+    const ctx = canvas.getContext("2d");
+    let t = 0;
+
+    function resize() {
+      canvas.width = canvas.offsetWidth;
+      canvas.height = canvas.offsetHeight;
+    }
+    resize();
+    window.addEventListener("resize", resize);
+
+    function draw() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.strokeStyle = strokeColor;
+      ctx.lineWidth = 1;
+      const lines = 14;
+      for (let i = 0; i < lines; i++) {
+        ctx.beginPath();
+        const baseY = (canvas.height / lines) * i;
+        for (let x = 0; x <= canvas.width; x += 24) {
+          const wave = Math.sin(x * 0.004 + t + i * 0.5) * 28 + Math.cos(x * 0.002 - t * 0.7) * 18;
+          const y = baseY + wave;
+          if (x === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+      }
+      t += 0.008;
+      requestAnimationFrame(draw);
+    }
+    draw();
+  }
+  initContourCanvas("hero-contour-canvas", "rgba(9, 10, 11, 0.06)");
+</script>
+</body></html>
